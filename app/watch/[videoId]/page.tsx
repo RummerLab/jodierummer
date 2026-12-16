@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import { YouTubeEmbed } from '@next/third-parties/google'
 import { Suspense } from 'react'
 import Script from 'next/script'
+import { toSchemaDateTime } from '@/lib/schema-datetime'
 
 interface YouTubeOEmbed {
   title: string
@@ -62,7 +63,7 @@ async function getVideoData(videoId: string) {
         description: `Watch "${oembedData.title}" by ${oembedData.author_name}. This video explores marine biology and climate change research.`,
         thumbnail: oembedData.thumbnail_url.replace('hqdefault', 'maxresdefault'),
         url: `https://www.youtube.com/embed/${videoId}`,
-        uploadDate: '2014-10-03', // Fallback date
+        uploadDate: toSchemaDateTime('2014-10-03'),
         duration: 'PT18M' // Fallback duration
       }
     }
@@ -90,7 +91,7 @@ async function getVideoData(videoId: string) {
       description: `Watch "${oembedData.title}" by ${oembedData.author_name}. This video explores marine biology and climate change research.`,
       thumbnail: oembedData.thumbnail_url.replace('hqdefault', 'maxresdefault'),
       url: `https://www.youtube.com/embed/${videoId}`,
-      uploadDate: video.snippet.publishedAt.split('T')[0],
+      uploadDate: toSchemaDateTime(video.snippet.publishedAt),
       duration: video.contentDetails.duration
     }
   } catch (error) {
