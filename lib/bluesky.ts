@@ -1,317 +1,330 @@
-import { AtpAgent, AppBskyFeedDefs } from '@atproto/api'
-import { unstable_cache } from 'next/cache'
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import { unstable_cache } from 'next/cache';
 
-// For authenticated requests, we use the PDS endpoint
-const agent = new AtpAgent({ 
-  service: 'https://bsky.social',
-  persistSession: () => {
-    // Session is handled per request
-    return Promise.resolve()
-  }
-})
-
-interface BlueskyPost {
-  text: string
-  repostText?: string
-  createdAt: string
-  uri: string
-  cid: string
-  indexedAt: string
-  replyCount: number
-  repostCount: number
-  likeCount: number
-  isRepost: boolean
+export interface BlueskyPost {
+  text: string;
+  repostText?: string;
+  createdAt: string;
+  uri: string;
+  cid: string;
+  indexedAt: string;
+  replyCount: number;
+  repostCount: number;
+  likeCount: number;
+  isRepost: boolean;
   author: {
-    handle: string
-    did: string
-  }
-  originalUri?: string
+    handle: string;
+    did: string;
+  };
+  originalUri?: string;
   aspectRatio?: {
-    width: number
-    height: number
-  }
+    width: number;
+    height: number;
+  };
   embed?: {
     images?: Array<{
-      thumb: string
-      fullsize: string
-      alt: string
-    }>
+      thumb: string;
+      fullsize: string;
+      alt: string;
+    }>;
     external?: {
-      uri: string
-      title: string
-      description: string
-      thumb?: string
-    }
+      uri: string;
+      title: string;
+      description: string;
+      thumb?: string;
+    };
     video?: {
-      thumb?: string
-      uri: string
-      title?: string
-    }
-  }
-  extractedUrl?: string
+      thumb?: string;
+      uri: string;
+      title?: string;
+    };
+  };
+  extractedUrl?: string;
+}
+
+interface BlueskyCacheFile {
+  posts?: BlueskyPost[];
 }
 
 interface FacetFeature {
-  $type: string
-  uri?: string
+  $type: string;
+  uri?: string;
 }
 
 interface Facet {
-  features?: FacetFeature[]
+  features?: FacetFeature[];
 }
 
-function extractUrl(text: string, facets?: Facet[]): string | undefined {
-  // First try to get URL from facets if available
+interface PostRecord {
+  reply?: unknown;
+  text?: string;
+  facets?: Facet[];
+  createdAt?: string;
+}
+
+interface FeedImage {
+  thumb: string;
+  fullsize: string;
+  alt?: string;
+}
+
+interface FeedEmbed {
+  $type?: string;
+  images?: FeedImage[];
+  external?: {
+    uri: string;
+    title: string;
+    description: string;
+    thumb?: string;
+  };
+  media?: FeedEmbed;
+  playlist?: string;
+  thumbnail?: string;
+  alt?: string;
+  aspectRatio?: {
+    width: number;
+    height: number;
+  };
+}
+
+interface FeedItem {
+  reason?: { $type?: string };
+  post: {
+    uri: string;
+    cid: string;
+    indexedAt: string;
+    replyCount?: number;
+    repostCount?: number;
+    likeCount?: number;
+    author: { handle: string; did: string };
+    record: PostRecord;
+    embed?: FeedEmbed;
+  };
+}
+
+const ACTOR = 'physiologyfish.bsky.social';
+const PUBLIC_FEED_URL = 'https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed';
+const CACHE_PATH = path.join(process.cwd(), 'data', 'bluesky-posts.json');
+const HOME_FEED_LIMIT = 20;
+
+const extractUrl = (text: string, facets?: Facet[]): string | undefined => {
   if (facets?.length) {
     for (const facet of facets) {
-      if (facet.features?.length) {
-        for (const feature of facet.features) {
-          // Skip mentions
-          if (feature.$type === 'app.bsky.richtext.facet#mention') continue
-          
-          // Only process explicit links
-          if (feature.$type === 'app.bsky.richtext.facet#link' && feature.uri) {
-            // Skip Bluesky links
-            if (feature.uri.includes('bsky.social') || feature.uri.includes('bsky.app')) continue
-            return feature.uri
+      for (const feature of facet.features ?? []) {
+        if (feature.$type === 'app.bsky.richtext.facet#mention') continue;
+        if (feature.$type === 'app.bsky.richtext.facet#link' && feature.uri) {
+          if (feature.uri.includes('bsky.social') || feature.uri.includes('bsky.app')) {
+            continue;
           }
+          return feature.uri;
         }
       }
     }
   }
 
-  // Fallback to regex extraction if no facet URL found
-  // More strict URL regex that requires a valid TLD
-  const urlRegex = /(https?:\/\/)?([a-zA-Z0-9-]+\.)+[a-zA-Z]{2,}(\/[^\s]*)?/g
-  const matches = text.match(urlRegex)
-  let url = matches ? matches[0] : undefined
+  const matches = text.match(/(https?:\/\/)?([a-zA-Z0-9-]+\.)+[a-zA-Z]{2,}(\/[^\s]*)?/g);
+  let url = matches?.[0];
+  if (!url) return undefined;
+  if (url.includes('bsky.app') || url.includes('.bsky.social')) return undefined;
+  if (!url.startsWith('http')) url = `https://${url}`;
+  try {
+    new URL(url);
+    return url;
+  } catch {
+    return undefined;
+  }
+};
 
-  // Validate the URL and skip Bluesky links
-  if (url) {
-    try {
-      // Skip Bluesky links and mentions
-      if (url.includes('bsky.app') || url.includes('.bsky.social')) return undefined
+const mapLiveFeedItem = (item: FeedItem): BlueskyPost | null => {
+  const record = item.post.record ?? {};
+  if (record.reply) return null;
 
-      // Check if it has a valid TLD
-      const hasValidTLD = /\.[a-zA-Z]{2,}/.test(url)
-      if (!hasValidTLD) return undefined
+  const embed = item.post.embed;
+  const mediaEmbed =
+    embed?.$type === 'app.bsky.embed.recordWithMedia#view'
+      ? embed.media
+      : embed;
+  const text = record.text || '';
+  const isRepost = item.reason?.$type === 'app.bsky.feed.defs#reasonRepost';
 
-      // Add https:// if missing
-      if (!url.startsWith('http')) {
-        url = 'https://' + url
-      }
-
-      // Try to construct a URL to validate it
-      new URL(url)
-      return url
-    } catch {
-      return undefined
+  let external;
+  if (mediaEmbed?.external?.uri) {
+    const uri = mediaEmbed.external.uri;
+    if (!uri.includes('.bsky.social') && !uri.includes('bsky.app')) {
+      external = {
+        uri,
+        title: mediaEmbed.external.title,
+        description: mediaEmbed.external.description,
+        thumb: mediaEmbed.external.thumb,
+      };
     }
   }
 
-  return undefined
-}
+  let video;
+  if (mediaEmbed?.$type === 'app.bsky.embed.video#view' && mediaEmbed.playlist) {
+    video = {
+      thumb: mediaEmbed.thumbnail,
+      uri: mediaEmbed.playlist,
+      title: mediaEmbed.alt || 'Video',
+    };
+  }
+
+  const aspectRatio = mediaEmbed?.aspectRatio ?? embed?.aspectRatio;
+  const extractedUrl = external?.uri || extractUrl(text, record.facets);
+
+  return {
+    text,
+    createdAt: record.createdAt || item.post.indexedAt,
+    uri: item.post.uri,
+    cid: item.post.cid,
+    indexedAt: item.post.indexedAt,
+    replyCount: item.post.replyCount || 0,
+    repostCount: item.post.repostCount || 0,
+    likeCount: item.post.likeCount || 0,
+    isRepost,
+    author: {
+      handle: item.post.author.handle,
+      did: item.post.author.did,
+    },
+    ...(aspectRatio ? { aspectRatio } : {}),
+    ...(mediaEmbed?.images || external || video
+      ? {
+          embed: {
+            ...(mediaEmbed?.images
+              ? {
+                  images: mediaEmbed.images.map((image) => ({
+                    thumb: image.thumb,
+                    fullsize: image.fullsize,
+                    alt: image.alt || '',
+                  })),
+                }
+              : {}),
+            ...(external ? { external } : {}),
+            ...(video ? { video } : {}),
+          },
+        }
+      : {}),
+    ...(extractedUrl ? { extractedUrl } : {}),
+  };
+};
+
+export const getCachedBlueskyPosts = async (): Promise<BlueskyPost[]> => {
+  try {
+    const raw = await readFile(CACHE_PATH, 'utf8');
+    const parsed = JSON.parse(raw) as BlueskyCacheFile;
+    return Array.isArray(parsed.posts) ? parsed.posts : [];
+  } catch (error) {
+    console.error('Error reading Bluesky cache:', error);
+    return [];
+  }
+};
+
+const fetchLiveBlueskyPosts = async (): Promise<BlueskyPost[]> => {
+  const url = new URL(PUBLIC_FEED_URL);
+  url.searchParams.set('actor', ACTOR);
+  url.searchParams.set('limit', String(HOME_FEED_LIMIT));
+  url.searchParams.set('filter', 'posts_no_replies');
+
+  const response = await fetch(url, {
+    headers: { Accept: 'application/json' },
+    next: { revalidate: 86400 },
+    signal: AbortSignal.timeout(10000),
+  });
+
+  if (!response.ok) {
+    throw new Error(`Bluesky feed request failed: ${response.status}`);
+  }
+
+  const page = (await response.json()) as { feed?: FeedItem[] };
+  return (page.feed ?? [])
+    .map(mapLiveFeedItem)
+    .filter((post): post is BlueskyPost => post !== null);
+};
+
+const isLocalBlueskyAsset = (value?: string): value is string =>
+  typeof value === 'string' && value.startsWith('/images/bluesky/');
+
+const preserveCachedMedia = (
+  livePost: BlueskyPost,
+  cachedPost?: BlueskyPost,
+): BlueskyPost => {
+  if (!livePost.embed || !cachedPost?.embed) return livePost;
+
+  const cachedImages = cachedPost.embed.images;
+  const images = livePost.embed.images?.map((image, index) => {
+    const cachedImage = cachedImages?.[index];
+    if (!cachedImage) return image;
+    return {
+      ...image,
+      thumb: isLocalBlueskyAsset(cachedImage.thumb) ? cachedImage.thumb : image.thumb,
+      fullsize: isLocalBlueskyAsset(cachedImage.fullsize)
+        ? cachedImage.fullsize
+        : image.fullsize,
+    };
+  });
+
+  const external = livePost.embed.external
+    ? {
+        ...livePost.embed.external,
+        thumb: isLocalBlueskyAsset(cachedPost.embed.external?.thumb)
+          ? cachedPost.embed.external.thumb
+          : livePost.embed.external.thumb,
+      }
+    : undefined;
+
+  const video = livePost.embed.video
+    ? {
+        ...livePost.embed.video,
+        thumb: isLocalBlueskyAsset(cachedPost.embed.video?.thumb)
+          ? cachedPost.embed.video.thumb
+          : livePost.embed.video.thumb,
+      }
+    : undefined;
+
+  return {
+    ...livePost,
+    embed: {
+      ...livePost.embed,
+      ...(images ? { images } : {}),
+      ...(external ? { external } : {}),
+      ...(video ? { video } : {}),
+    },
+  };
+};
+
+const mergeLiveWithCache = (
+  live: BlueskyPost[],
+  cached: BlueskyPost[],
+): BlueskyPost[] => {
+  const merged = new Map<string, BlueskyPost>();
+  for (const post of cached) {
+    merged.set(post.uri, post);
+  }
+  for (const post of live) {
+    merged.set(post.uri, preserveCachedMedia(post, merged.get(post.uri)));
+  }
+
+  return [...merged.values()].toSorted(
+    (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime(),
+  );
+};
 
 export const getBlueskyPosts = unstable_cache(
   async (): Promise<BlueskyPost[]> => {
-    if (!process.env.BLUESKY_USERNAME || !process.env.BLUESKY_APP_PASSWORD) {
-      return []
-    }
+    const cached = await getCachedBlueskyPosts();
 
     try {
-      const { success } = await agent.login({
-        identifier: process.env.BLUESKY_USERNAME,
-        password: process.env.BLUESKY_APP_PASSWORD
-      })
-
-      if (!success) {
-        throw new Error('Login failed')
-      }
-
-      const response = await agent.app.bsky.feed.getAuthorFeed({
-        actor: process.env.BLUESKY_USERNAME,
-        limit: 20
-      })
-
-interface PostRecord {
-  reply?: unknown
-  text?: string
-  facets?: Facet[]
-  record?: PostRecord
-  uri?: string
-  createdAt?: string
-}
-
-interface PostEmbed {
-  $type?: string
-  external?: {
-    uri: string
-    title: string
-    description: string
-    thumb?: string
-  }
-  video?: {
-    thumb?: string
-    playlist?: string
-    uri?: string
-    alt?: string
-  }
-  images?: Array<{
-    thumb: string
-    fullsize: string
-    alt: string
-  }>
-  thumbnail?: string
-  playlist?: string
-  alt?: string
-  aspectRatio?: {
-    width: number
-    height: number
-  }
-  record?: {
-    $type?: string
-    value?: PostRecord & {
-      embed?: PostEmbed
-      embeds?: PostEmbed[]
-      text?: string
-    }
-  }
-}
-
-      return response.data.feed
-        .filter((post: AppBskyFeedDefs.FeedViewPost) => {
-          // Filter out replies (posts that have a 'reply' property)
-          const record = post.post.record as PostRecord
-          return !record.reply
-        })
-        .map((post: AppBskyFeedDefs.FeedViewPost) => {
-          const record = post.post.record as PostRecord
-          const embed = post.post.embed as PostEmbed | undefined
-          const isRepost = post.reason?.$type === 'app.bsky.feed.defs#reasonRepost'
-          
-          try {
-            // For reposts, get the original post data
-            const repostRecord = isRepost ? (record?.record as PostRecord) : null
-            
-            // Get the correct post data and author
-            const postData = isRepost ? repostRecord : record
-            const postUri = isRepost ? repostRecord?.uri : post.post.uri
-            const postText = isRepost ? repostRecord?.text || '' : record.text || ''
-            const repostText = isRepost ? record.text || '' : undefined
-            
-            // Get author data - for reposts, we want the original post's author
-            const postAuthor = isRepost ? post.post.author : post.post.author
-            
-            if (!postAuthor?.handle) {
-              console.error('Missing author data for post:', post.post.uri)
-              return null
-            }
-
-            // Handle external links in embeds
-            let externalEmbed = undefined
-            let videoEmbed = undefined
-            
-            if (embed?.external) {
-              // Skip if it's a Bluesky link
-              if (!embed.external.uri.includes('.bsky.social') && !embed.external.uri.includes('bsky.app')) {
-                externalEmbed = {
-                  uri: embed.external.uri,
-                  title: embed.external.title,
-                  description: embed.external.description,
-                  thumb: embed.external.thumb
-                }
-              }
-            } else if (embed?.$type === 'app.bsky.embed.video#view') {
-              // Handle direct video embeds
-              if (embed.playlist) {
-                videoEmbed = {
-                  thumb: embed.thumbnail,
-                  uri: embed.playlist,
-                  title: embed.alt || 'Video'
-                }
-              }
-            } else if (embed?.record?.$type === 'app.bsky.embed.record#view') {
-              // Handle video embeds from record views
-              const recordEmbed = embed.record.value as (PostRecord & {
-                embed?: PostEmbed
-                embeds?: PostEmbed[]
-              })
-
-              // Check for video in different embed structures
-              let foundVideo = recordEmbed?.embed?.video
-              
-              // Also check for video in embeds array
-              if (!foundVideo && recordEmbed?.embeds) {
-                const videoEmbedObj = recordEmbed.embeds.find((e) => e.$type?.includes('video'))
-                if (videoEmbedObj?.video) {
-                  foundVideo = videoEmbedObj.video
-                }
-              }
-
-              if (foundVideo) {
-                const videoUri = foundVideo.uri || foundVideo.playlist
-                if (videoUri) {
-                  videoEmbed = {
-                    thumb: foundVideo.thumb,
-                    uri: videoUri,
-                    title: recordEmbed.text || foundVideo.alt || 'Video'
-                  }
-                }
-              }
-            }
-
-            // Get URL from embed, repost text, or original post text
-            const extractedUrl = externalEmbed?.uri || 
-              (repostText && extractUrl(repostText, record?.facets)) || 
-              extractUrl(postText, postData?.facets)
-
-            const result: BlueskyPost = {
-              text: postText,
-              repostText,
-              createdAt: postData?.createdAt || new Date().toISOString(),
-              uri: postUri || post.post.uri,
-              cid: post.post.cid,
-              indexedAt: post.post.indexedAt,
-              replyCount: post.post.replyCount || 0,
-              repostCount: post.post.repostCount || 0,
-              likeCount: post.post.likeCount || 0,
-              isRepost,
-              author: {
-                handle: postAuthor.handle,
-                did: postAuthor.did
-              },
-              ...(embed?.$type === 'app.bsky.embed.video#view' && {
-                aspectRatio: embed.aspectRatio
-              }),
-              embed: embed?.images || externalEmbed || videoEmbed ? {
-                ...(embed?.images && {
-                  images: embed.images.map((img) => ({
-                    thumb: img.thumb,
-                    fullsize: img.fullsize,
-                    alt: img.alt || '',
-                  }))
-                }),
-                ...(externalEmbed && { external: externalEmbed }),
-                ...(videoEmbed && { video: videoEmbed })
-              } : undefined,
-              extractedUrl
-            }
-
-            return result
-          } catch (err) {
-            console.error('Error processing post:', post.post.uri, err)
-            return null
-          }
-        })
-        .filter((post): post is BlueskyPost => post !== null)
+      const live = await fetchLiveBlueskyPosts();
+      return mergeLiveWithCache(live, cached).slice(0, HOME_FEED_LIMIT);
     } catch (error) {
-      console.error('Error fetching Bluesky posts:', error)
-      return []
+      console.error('Error fetching live Bluesky posts:', error);
+      return cached.slice(0, HOME_FEED_LIMIT);
     }
   },
   ['bluesky-posts'],
   {
-    revalidate: 86400, // 24 hours in seconds
-    tags: ['bluesky']
-  }
-)
+    revalidate: 86400,
+    tags: ['bluesky'],
+  },
+);

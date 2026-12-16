@@ -44,6 +44,7 @@ If you suspect a security issue, run `snyk test`.
 - Style with Tailwind. UI must work in light and dark modes, and on desktop, tablet, and mobile.
 - Use Radix primitives already in the project for accessible interactive UI.
 - Team data and featured papers come from RummerLab APIs (`https://rummerlab.com/api/scholar/ynWS968AAAAJ/team` and `https://rummerlab.com/api/papers`). Do not hardcode featured publications.
+- Bluesky history lives in this repo (`data/bluesky-posts.json` plus images under `public/images/bluesky/`). `pnpm run download-bluesky` (also `prebuild`) refreshes the cache from the public Bluesky API. The homepage feed merges that cache with a live fetch so posts still render if the API is down. Do not move this archive to RummerLab unless another site needs it.
 - Video JSON-LD `uploadDate` values must be ISO 8601 datetimes with a time zone (`toSchemaDateTime` in `lib/schema-datetime.ts`). Date-only values fail Google Search Console.
 - Use `git mv` when moving files.
 - Complete the change: no TODOs or placeholders. File a GitHub issue for follow-up work instead of leaving TODO comments or README notes.
