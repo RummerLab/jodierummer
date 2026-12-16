@@ -28,6 +28,53 @@ export const DEFAULT_FEATURED_LIMIT = 5;
 export const JODIE_SCHOLAR_ID = 'ynWS968AAAAJ';
 
 const PAPERS_REVALIDATE_SECONDS = 3600;
+const HTML_TAG_BODY_PATTERN = /^\/?[a-z][a-z0-9:_-]*(?:\s[^<>]*)?\/?$/i;
+
+const HTML_ENTITIES: Record<string, string> = {
+  '&nbsp;': ' ',
+  '&amp;': '&',
+  '&quot;': '"',
+  '&#39;': "'",
+  '&apos;': "'",
+  '&lt;': '<',
+  '&gt;': '>',
+};
+
+export const stripHtmlTags = (value: string): string => {
+  let result = '';
+  let index = 0;
+
+  while (index < value.length) {
+    if (value[index] === '<') {
+      const closeIndex = value.indexOf('>', index + 1);
+      if (closeIndex !== -1) {
+        const tagBody = value.slice(index + 1, closeIndex);
+        if (HTML_TAG_BODY_PATTERN.test(tagBody)) {
+          index = closeIndex + 1;
+          continue;
+        }
+      }
+    }
+    result += value[index];
+    index += 1;
+  }
+
+  return result;
+};
+
+export const plainText = (value: string | undefined): string => {
+  if (!value) {
+    return '';
+  }
+
+  return stripHtmlTags(value)
+    .replace(
+      /&(?:nbsp|amp|quot|#39|apos|lt|gt);/gi,
+      (entity) => HTML_ENTITIES[entity.toLowerCase()] ?? entity,
+    )
+    .replace(/\s+/g, ' ')
+    .trim();
+};
 
 const isNonEmptyString = (value: unknown): value is string =>
   typeof value === 'string' && value.trim().length > 0;
@@ -101,4 +148,4 @@ export const findRummerlabPaper = (
 };
 
 export const getPaperDisplayTitle = (paper: RummerlabPaper): string =>
-  (paper.title?.trim() || paper.name).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  plainText(paper.title?.trim() || paper.name);

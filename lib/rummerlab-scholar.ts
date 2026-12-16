@@ -25,11 +25,14 @@ export interface RummerlabScholarPublication {
 
 interface RummerlabScholarPublicationsPage {
   total?: number;
+  limit?: number;
+  offset?: number;
   publications?: unknown[];
 }
 
 const SCHOLAR_REVALIDATE_SECONDS = 3600;
 const SCHOLAR_PUBLICATIONS_LIMIT = 200;
+const MAX_SCHOLAR_PAGES = 20;
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   Boolean(value) && typeof value === 'object';
@@ -61,13 +64,28 @@ const fetchScholarJson = async (path: string): Promise<unknown> => {
 };
 
 export const getRummerlabScholarPublications = async (): Promise<RummerlabScholarPublication[]> => {
-  const page = (await fetchScholarJson(
-    `/api/scholar/${encodeURIComponent(JODIE_SCHOLAR_ID)}/publications?limit=${SCHOLAR_PUBLICATIONS_LIMIT}`,
-  )) as RummerlabScholarPublicationsPage | null;
+  const publications: RummerlabScholarPublication[] = [];
+  let offset = 0;
 
-  if (!page || !Array.isArray(page.publications)) {
-    return [];
+  for (let pageIndex = 0; pageIndex < MAX_SCHOLAR_PAGES; pageIndex += 1) {
+    const page = (await fetchScholarJson(
+      `/api/scholar/${encodeURIComponent(JODIE_SCHOLAR_ID)}/publications?limit=${SCHOLAR_PUBLICATIONS_LIMIT}&offset=${offset}`,
+    )) as RummerlabScholarPublicationsPage | null;
+
+    if (!page || !Array.isArray(page.publications) || page.publications.length === 0) {
+      break;
+    }
+
+    publications.push(...page.publications.filter(isScholarPublication));
+    offset += page.publications.length;
+
+    if (
+      (typeof page.total === 'number' && offset >= page.total) ||
+      page.publications.length < SCHOLAR_PUBLICATIONS_LIMIT
+    ) {
+      break;
+    }
   }
 
-  return page.publications.filter(isScholarPublication);
+  return publications;
 };

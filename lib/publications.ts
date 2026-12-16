@@ -1,8 +1,11 @@
 import {
   getPaperDisplayTitle,
+  plainText,
   type RummerlabPaper,
 } from '@/lib/rummerlab-papers';
 import type { RummerlabScholarPublication } from '@/lib/rummerlab-scholar';
+
+export { plainText };
 
 export interface PublicationListItem {
   id: string;
@@ -29,23 +32,6 @@ export const normalizeDoi = (value: string | undefined): string => {
     .trim()
     .replace(/^https?:\/\/(dx\.)?doi\.org\//i, '')
     .toLowerCase();
-};
-
-export const plainText = (value: string | undefined): string => {
-  if (!value) {
-    return '';
-  }
-
-  return value
-    .replace(/<[^>]+>/g, '')
-    .replace(/&nbsp;/gi, ' ')
-    .replace(/&amp;/gi, '&')
-    .replace(/&quot;/gi, '"')
-    .replace(/&#39;|&apos;/gi, "'")
-    .replace(/&lt;/gi, '<')
-    .replace(/&gt;/gi, '>')
-    .replace(/\s+/g, ' ')
-    .trim();
 };
 
 export const normalizeTitle = (value: string | undefined): string => {
@@ -106,8 +92,14 @@ const paperYear = (paper: RummerlabPaper): number | null =>
 
 const scholarYear = (publication: RummerlabScholarPublication): number | null => {
   const raw = publication.bib.pub_year;
-  const parsed = typeof raw === 'number' ? raw : Number(raw);
-  return Number.isFinite(parsed) ? parsed : null;
+  if (typeof raw === 'number') {
+    return Number.isInteger(raw) && raw > 0 ? raw : null;
+  }
+  if (typeof raw === 'string' && raw.trim().length > 0) {
+    const parsed = Number(raw.trim());
+    return Number.isInteger(parsed) && parsed > 0 ? parsed : null;
+  }
+  return null;
 };
 
 const paperAuthors = (paper: RummerlabPaper): string =>
@@ -223,8 +215,10 @@ const toListItem = (
     plainText(publication?.bib.title) ||
     (paper ? plainText(getPaperDisplayTitle(paper)) : '') ||
     'Untitled publication';
-  const year = publication ? scholarYear(publication) : paper ? paperYear(paper) : null;
-  const doiUrl = toDoiUrl(publication?.doi || paper?.doi);
+  const year =
+    (publication ? scholarYear(publication) : null) ??
+    (paper ? paperYear(paper) : null);
+  const doiUrl = toDoiUrl(publication?.doi || publication?.doi_link || paper?.doi);
   const pdfUrl = toRummerlabPdfUrl(paper?.url);
   const publisherUrl = toSafeHttpUrl(publication?.pub_url);
 
