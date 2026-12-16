@@ -1,8 +1,11 @@
 import Link from 'next/link'
-import Image from 'next/image'
 import Script from 'next/script'
 import { YouTubeEmbed } from '@next/third-parties/google'
 import { Suspense } from 'react'
+import { MediaCoverageCard } from '@/components/media/MediaCoverageCard'
+import { getRummerlabMediaForSite } from '@/lib/rummerlab-media'
+
+export const revalidate = 86400
 
 export const metadata = {
     title: "Media",
@@ -42,7 +45,9 @@ function VideoSkeleton() {
     )
 }
 
-export default function MediaPage() {
+export default async function MediaPage() {
+    const mediaItems = await getRummerlabMediaForSite()
+
     return (
         <div className="bg-white dark:bg-slate-950">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -159,114 +164,23 @@ export default function MediaPage() {
                 <section aria-labelledby="media-coverage-title" className="mb-20">
                     <h2 id="media-coverage-title" className="text-3xl font-semibold text-slate-900 dark:text-white mb-6">Recent Media Coverage</h2>
                     <div className="max-w-3xl space-y-8">
-                        {/* BBC Statement */}
-                        <div className="bg-slate-50 dark:bg-slate-900 rounded-xl p-6">
-                            <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-4">BBC</h3>
-                            <p className="text-slate-600 dark:text-slate-400 mb-4">October 5, 2026</p>
-                            <p className="text-slate-700 dark:text-slate-300 mb-4">
-                                Statement by Professor Jodie Rummer for the BBC.
+                        {mediaItems.length === 0 ? (
+                            <p className="text-slate-600 dark:text-slate-300">
+                                Media coverage is currently unavailable. See the full catalogue on{' '}
+                                <Link href="https://rummerlab.com/media" className="text-blue-600 hover:text-blue-500 font-medium">
+                                    RummerLab
+                                </Link>
+                                .
                             </p>
-                            <audio
-                                controls
-                                preload="metadata"
-                                className="w-full"
-                                aria-label="Listen to Professor Jodie Rummer's BBC statement, October 2026"
-                            >
-                                <source
-                                    src="/audio/jodie-rummer-bbc-statement-2026-10-05.m4a"
-                                    type="audio/mp4"
+                        ) : (
+                            mediaItems.map((item) => (
+                                <MediaCoverageCard
+                                    key={`${item.date}-${item.source}-${item.title}`}
+                                    item={item}
                                 />
-                                Your browser does not support the audio element.
-                            </audio>
-                        </div>
+                            ))
+                        )}
 
-                        {/* Cairns Post */}
-                        <div className="bg-slate-50 dark:bg-slate-900 rounded-xl p-6">
-                            <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-4">Cairns Post</h3>
-                            <p className="text-slate-600 dark:text-slate-400 mb-4">January 16, 2026</p>
-                            <div className="relative w-full aspect-4/3 rounded-lg overflow-hidden bg-slate-100 dark:bg-slate-800">
-                                <Image
-                                    src="/images/media/2026-01-16-Cairns-Post.jpg"
-                                    alt="Cairns Post article featuring Dr. Jodie Rummer"
-                                    fill
-                                    className="object-contain"
-                                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                                />
-                            </div>
-                        </div>
-
-                        {/* Discover Wildlife */}
-                        <div className="bg-slate-50 dark:bg-slate-900 rounded-xl p-6">
-                            <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-4">Discover Wildlife</h3>
-                            <p className="text-slate-600 dark:text-slate-400 mb-4">January 15, 2026</p>
-                            <p className="text-slate-700 dark:text-slate-300 mb-4">
-                                &quot;Walking sharks&quot; found off Australian coast. A closer look reveals extraordinary new discovery about epaulette shark reproduction.
-                            </p>
-                            <Link 
-                                href="https://www.discoverwildlife.com/animal-facts/marine-animals/epaulette-shark-reproduction"
-                                target="_blank"
-                                rel="noopener"
-                                className="inline-flex items-center text-blue-600 hover:text-blue-500 font-medium gap-2"
-                            >
-                                Read article on Discover Wildlife
-                                <span>↗</span>
-                            </Link>
-                        </div>
-
-                        {/* ABC News */}
-                        <div className="bg-slate-50 dark:bg-slate-900 rounded-xl p-6">
-                            <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-4">ABC News</h3>
-                            <p className="text-slate-600 dark:text-slate-400 mb-4">January 16, 2026</p>
-                            <div className="space-y-4">
-                                <div>
-                                    <p className="text-slate-700 dark:text-slate-300 mb-2">
-                                        Captive epaulette sharks lay eggs using no extra energy, JCU research finds
-                                    </p>
-                                    <Link 
-                                        href="https://www.abc.net.au/news/2026-01-16/captive-epaulette-sharks-make-lay-eggs-using-no-extra-energy-jcu/106231990"
-                                        target="_blank"
-                                        rel="noopener"
-                                        className="inline-flex items-center text-blue-600 hover:text-blue-500 font-medium gap-2"
-                                    >
-                                        Read article on ABC News
-                                        <span>↗</span>
-                                    </Link>
-                                </div>
-                                <div>
-                                    <p className="text-slate-700 dark:text-slate-300 mb-2">
-                                        Epaulette sharks are breaking the rules of biology
-                                    </p>
-                                    <Link 
-                                        href="https://www.abc.net.au/news/2026-01-16/epaulette-sharks-are-breaking-the-rules-of-biology/106229708"
-                                        target="_blank"
-                                        rel="noopener"
-                                        className="inline-flex items-center text-blue-600 hover:text-blue-500 font-medium gap-2"
-                                    >
-                                        Read article on ABC News
-                                        <span>↗</span>
-                                    </Link>
-                                </div>
-                            </div>
-                        </div>
-
-                        {/* The Conversation */}
-                        <div className="bg-slate-50 dark:bg-slate-900 rounded-xl p-6">
-                            <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-4">The Conversation</h3>
-                            <p className="text-slate-600 dark:text-slate-400 mb-4">June 23, 2025</p>
-                            <p className="text-slate-700 dark:text-slate-300 mb-4">
-                                Sharks freeze when you turn them upside down – and there&apos;s no good reason why. Research explores tonic immobility in sharks, rays and their relatives.
-                            </p>
-                            <Link 
-                                href="https://theconversation.com/sharks-freeze-when-you-turn-them-upside-down-and-theres-no-good-reason-why-259448"
-                                target="_blank"
-                                rel="noopener"
-                                className="inline-flex items-center text-blue-600 hover:text-blue-500 font-medium gap-2"
-                            >
-                                Read article on The Conversation
-                                <span>↗</span>
-                            </Link>
-                        </div>
-                        
                         <div className="text-center py-4">
                             <p className="text-slate-600 dark:text-slate-300 mb-4">
                                 See more media on <Link href="https://rummerlab.com/media" className="text-blue-600 hover:text-blue-500 font-medium">RummerLab</Link>.
