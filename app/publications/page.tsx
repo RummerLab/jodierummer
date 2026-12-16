@@ -1,39 +1,18 @@
 import Link from 'next/link'
 import Script from 'next/script'
-import { getRummerlabFeaturedPapers } from '@/lib/rummerlab-papers'
+import { PublicationEntry } from '@/components/publications/PublicationEntry'
+import {
+  buildPublicationList,
+  splitPublicationsByKind,
+} from '@/lib/publications'
+import {
+  getPaperDisplayTitle,
+  getRummerlabFeaturedPapers,
+  getRummerlabPapers,
+} from '@/lib/rummerlab-papers'
+import { getRummerlabScholarPublications } from '@/lib/rummerlab-scholar'
 
-interface JournalArticle {
-    id: string
-    title: string
-    authors: string
-    journal: string
-    year: number
-    volume?: string
-    issue?: string
-    pages?: string
-    doi: string
-    abstract: string
-    keywords?: string[]
-}
-
-interface BookChapter {
-    id: string
-    title: string
-    authors: string
-    book: string
-    editors: string
-    publisher: string
-    year: number
-    pages?: string
-    doi: string
-    abstract: string
-    keywords?: string[]
-}
-
-interface Publications {
-    journalArticles: JournalArticle[]
-    bookChapters: BookChapter[]
-}
+export const revalidate = 3600
 
 export const metadata = {
   title: "Publications - Dr. Jodie Rummer",
@@ -45,23 +24,26 @@ export const metadata = {
   }
 }
 
-const publications: Publications = {
-  journalArticles: [],
-  bookChapters: []
-}
-
-const categories = [
-  { name: 'Journal Articles', count: 133 },
-  { name: 'Book Chapters', count: 18 },
-  { name: 'Conference Proceedings', count: 8 },
-  { name: 'Editorial Commentaries', count: 23 },
-]
-
 export default async function PublicationsPage() {
-  const featuredPapers = await getRummerlabFeaturedPapers();
+  const [featuredPapers, papers, scholarPublications] = await Promise.all([
+    getRummerlabFeaturedPapers(),
+    getRummerlabPapers(),
+    getRummerlabScholarPublications(),
+  ])
+
+  const publicationItems = buildPublicationList(papers, scholarPublications)
+  const { journalArticles, bookChapters } = splitPublicationsByKind(publicationItems)
+  const freePdfCount = publicationItems.filter((item) => item.pdfUrl).length
+
+  const categories = [
+    { name: 'Publications', count: publicationItems.length },
+    { name: 'Journal Articles', count: journalArticles.length },
+    { name: 'Book Chapters', count: bookChapters.length },
+    { name: 'Free PDFs', count: freePdfCount },
+  ]
+
   return (
     <div className="bg-white dark:bg-slate-950">
-      {/* Hero section */}
       <div className="relative isolate overflow-hidden bg-linear-to-b from-blue-100/20 dark:from-blue-950/20">
         <div className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8">
           <div className="mx-auto max-w-2xl lg:mx-0">
@@ -69,7 +51,7 @@ export default async function PublicationsPage() {
               Publications
             </h1>
             <p className="mt-6 text-lg leading-8 text-slate-600 dark:text-slate-300">
-              Dr. Rummer&apos;s research has been published in leading scientific journals, contributing to our understanding of marine biology, fish physiology, and climate change impacts. Her work has received 5,918 citations with an h-index of 45 and an i10-index of 100.
+              Dr. Rummer&apos;s research has been published in leading scientific journals, contributing to our understanding of marine biology, fish physiology, and climate change impacts. Free PDFs are hosted on RummerLab.
             </p>
           </div>
           <div className="mx-auto mt-16 max-w-2xl lg:mx-0">
@@ -87,7 +69,6 @@ export default async function PublicationsPage() {
         </div>
       </div>
 
-      {/* Featured Publications */}
       <div id="featured" className="mx-auto max-w-7xl px-6 lg:px-8 py-24 scroll-mt-24">
         <div className="mx-auto max-w-3xl">
           <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white mb-8">
@@ -97,18 +78,22 @@ export default async function PublicationsPage() {
             <div className="space-y-6">
               {featuredPapers.map((paper) => (
                 <article key={paper.filename} className="relative isolate">
-                  <div className="flex items-center gap-x-4 text-xs">
+                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-slate-500 dark:text-slate-400">
                     {paper.year ? (
-                      <time dateTime={String(paper.year)} className="text-slate-500 dark:text-slate-400">
-                        {paper.year}
-                      </time>
+                      <time dateTime={String(paper.year)}>{paper.year}</time>
                     ) : null}
+                    {paper.journal || paper.book ? <span>{paper.journal || paper.book}</span> : null}
                   </div>
                   <h3 className="mt-3 text-lg font-semibold leading-6 text-slate-900 dark:text-white">
                     <a href={paper.url} target="_blank" rel="noopener noreferrer" className="hover:text-blue-600 dark:hover:text-blue-400">
-                      {paper.name}
+                      {getPaperDisplayTitle(paper)}
                     </a>
                   </h3>
+                  {paper.authors?.length ? (
+                    <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-300">
+                      {paper.authors.join(', ')}
+                    </p>
+                  ) : null}
                   <p className="mt-4 text-sm">
                     <a
                       href={paper.url}
@@ -137,47 +122,15 @@ export default async function PublicationsPage() {
         </div>
       </div>
 
-      {/* Journal Articles section */}
       <div id="articles" className="mx-auto max-w-7xl px-6 lg:px-8 py-24 scroll-mt-24">
         <div className="mx-auto max-w-3xl">
           <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white mb-8">
             Journal Articles
           </h2>
-          {publications.journalArticles.length > 0 ? (
+          {journalArticles.length > 0 ? (
             <div className="space-y-8">
-              {publications.journalArticles.map((article) => (
-                <article key={article.id} className="relative isolate flex flex-col gap-8 lg:flex-row">
-                  <div>
-                    <div className="flex items-center gap-x-4 text-xs">
-                      <time dateTime={article.year.toString()} className="text-slate-500 dark:text-slate-400">
-                        {article.year}
-                      </time>
-                      <span className="text-slate-500 dark:text-slate-400">{article.journal}</span>
-                    </div>
-                    <div className="group relative max-w-xl">
-                      <h3 className="mt-3 text-lg font-semibold leading-6 text-slate-900 dark:text-white">
-                        <a href={`https://doi.org/${article.doi}`} target="_blank" rel="noopener noreferrer" className="hover:text-blue-600 dark:hover:text-blue-400">
-                          {article.title}
-                        </a>
-                      </h3>
-                      <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-300">
-                        {article.authors}
-                      </p>
-                      <p className="mt-4 text-sm leading-6 text-slate-600 dark:text-slate-300">
-                        {article.abstract}
-                      </p>
-                    </div>
-                    {article.keywords && (
-                      <div className="mt-4 flex flex-wrap gap-2">
-                        {article.keywords.map((keyword) => (
-                          <span key={keyword} className="inline-flex items-center rounded-md bg-blue-50 dark:bg-blue-900/30 px-2 py-1 text-xs font-medium text-blue-700 dark:text-blue-300">
-                            {keyword}
-                          </span>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                </article>
+              {journalArticles.map((item) => (
+                <PublicationEntry key={item.id} item={item} />
               ))}
             </div>
           ) : (
@@ -195,51 +148,16 @@ export default async function PublicationsPage() {
         </div>
       </div>
 
-      {/* Book Chapters section */}
       <div id="books" className="bg-slate-50 dark:bg-slate-900 scroll-mt-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8 py-24">
           <div className="mx-auto max-w-3xl">
             <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white mb-8">
               Book Chapters
             </h2>
-            {publications.bookChapters.length > 0 ? (
+            {bookChapters.length > 0 ? (
               <div className="space-y-8">
-                {publications.bookChapters.map((chapter) => (
-                  <article key={chapter.id} className="relative isolate flex flex-col gap-8 lg:flex-row">
-                    <div>
-                      <div className="flex items-center gap-x-4 text-xs">
-                        <time dateTime={chapter.year.toString()} className="text-slate-500 dark:text-slate-400">
-                          {chapter.year}
-                        </time>
-                        <span className="text-slate-500 dark:text-slate-400">{chapter.book}</span>
-                      </div>
-                      <div className="group relative max-w-xl">
-                        <h3 className="mt-3 text-lg font-semibold leading-6 text-slate-900 dark:text-white">
-                          <a href={`https://doi.org/${chapter.doi}`} target="_blank" rel="noopener noreferrer" className="hover:text-blue-600 dark:hover:text-blue-400">
-                            {chapter.title}
-                          </a>
-                        </h3>
-                        <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-300">
-                          {chapter.authors}
-                        </p>
-                        <p className="mt-2 text-sm leading-6 text-slate-500 dark:text-slate-400">
-                          In: {chapter.editors} (Eds.), {chapter.publisher}
-                        </p>
-                        <p className="mt-4 text-sm leading-6 text-slate-600 dark:text-slate-300">
-                          {chapter.abstract}
-                        </p>
-                      </div>
-                      {chapter.keywords && (
-                        <div className="mt-4 flex flex-wrap gap-2">
-                          {chapter.keywords.map((keyword) => (
-                            <span key={keyword} className="inline-flex items-center rounded-md bg-blue-50 dark:bg-blue-900/30 px-2 py-1 text-xs font-medium text-blue-700 dark:text-blue-300">
-                              {keyword}
-                            </span>
-                          ))}
-                        </div>
-                      )}
-                    </div>
-                  </article>
+                {bookChapters.map((item) => (
+                  <PublicationEntry key={item.id} item={item} />
                 ))}
               </div>
             ) : (
@@ -258,7 +176,6 @@ export default async function PublicationsPage() {
         </div>
       </div>
 
-      {/* Add structured data */}
       <Script id="schema-publications" type="application/ld+json">
         {JSON.stringify({
           '@context': 'https://schema.org',
@@ -269,38 +186,14 @@ export default async function PublicationsPage() {
           author: {
             '@id': 'https://jodierummer.com/#person'
           },
-          hasPart: [
-            ...featuredPapers.map(paper => ({
-              '@type': 'ScholarlyArticle',
-              headline: paper.name,
-              datePublished: paper.year ?? undefined,
-              url: paper.url
-            })),
-            ...publications.journalArticles.map(article => ({
-              '@type': 'ScholarlyArticle',
-              headline: article.title,
-              author: article.authors.split(', ').map(author => ({
-                '@type': 'Person',
-                name: author
-              })),
-              datePublished: article.year,
-              publisher: article.journal,
-              description: article.abstract,
-              sameAs: `https://doi.org/${article.doi}`
-            })),
-            ...publications.bookChapters.map(chapter => ({
-              '@type': 'Chapter',
-              headline: chapter.title,
-              author: chapter.authors.split(', ').map(author => ({
-                '@type': 'Person',
-                name: author
-              })),
-              datePublished: chapter.year,
-              publisher: chapter.publisher,
-              description: chapter.abstract,
-              sameAs: `https://doi.org/${chapter.doi}`
-            }))
-          ]
+          hasPart: publicationItems.map((item) => ({
+            '@type': item.kind === 'book' ? 'Chapter' : 'ScholarlyArticle',
+            headline: item.title,
+            datePublished: item.year ?? undefined,
+            publisher: item.venue || undefined,
+            url: item.pdfUrl ?? item.doiUrl ?? item.publisherUrl,
+            sameAs: item.doiUrl,
+          })),
         })}
       </Script>
     </div>
