@@ -168,6 +168,17 @@ export default function MainMenu() {
         <NavigationMenu.Item>
           <NavigationMenu.Link asChild>
             <Link
+              href="/collaborators"
+              className="block px-3 py-2 text-sm font-semibold text-slate-900 hover:text-blue-600 dark:text-slate-200 dark:hover:text-blue-400 transition-colors"
+            >
+              Collaborators
+            </Link>
+          </NavigationMenu.Link>
+        </NavigationMenu.Item>
+
+        <NavigationMenu.Item>
+          <NavigationMenu.Link asChild>
+            <Link
               href="/media"
               className="block px-3 py-2 text-sm font-semibold text-slate-900 hover:text-blue-600 dark:text-slate-200 dark:hover:text-blue-400 transition-colors"
             >

@@ -18,6 +18,7 @@ const navigation = {
             ]
         },
         { name: 'Publications', href: '/publications' },
+        { name: 'Collaborators', href: '/collaborators' },
         { name: 'Women in Science', href: '/women-in-science' },
         { name: 'Contact', href: '/contact' },
     ]

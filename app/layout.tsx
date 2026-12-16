@@ -101,7 +101,7 @@ export default function RootLayout({
       <body className="min-h-screen flex flex-col bg-white dark:bg-slate-950">
         <MainNav />
         <Navbar />
-        <main className="grow pt-16">
+        <main className="grow bg-white pt-16 dark:bg-slate-950">
           {children}
         </main>
         <Footer />

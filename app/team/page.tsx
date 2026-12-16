@@ -1,5 +1,7 @@
 import { Metadata } from 'next'
+import Link from 'next/link'
 import { TeamMember } from '@/components/team/TeamMember'
+import { CollaboratorsMap } from '@/components/collaborators/CollaboratorsMap'
 
 interface TeamMemberData {
   name: string
@@ -43,8 +45,8 @@ interface TeamMemberData {
 }
 
 export const metadata: Metadata = {
-  title: 'Our Team | Physioshark Project',
-  description: 'Meet the dedicated researchers and scientists behind the Physioshark Project.',
+  title: 'Our Team',
+  description: 'Meet the researchers working with Dr. Jodie Rummer, and see the global collaborators map.',
 }
 
 // Fallback team data to use when API fetch fails
@@ -104,22 +106,47 @@ export default async function TeamPage() {
   const team = await getTeamMembers();
 
   return (
-    <main className="container mx-auto px-4 py-12">
-      <h1 className="text-4xl font-bold mb-8 text-center">Our Team</h1>
-      
-      {team.length === 0 ? (
-        <div className="text-center py-12">
-          <p className="text-lg text-slate-600 dark:text-slate-400">
-            Team information is currently being updated. Please check back soon.
-          </p>
-        </div>
-      ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {team.map((member: TeamMemberData) => (
-            <TeamMember key={member.name} member={member} />
-          ))}
-        </div>
-      )}
+    <main className="bg-white dark:bg-slate-950">
+      <div className="container mx-auto px-4 py-12">
+        <h1 className="text-4xl font-bold mb-8 text-center text-slate-900 dark:text-white">Our Team</h1>
+
+        {team.length === 0 ? (
+          <div className="text-center py-12">
+            <p className="text-lg text-slate-600 dark:text-slate-400">
+              Team information is currently being updated. Please check back soon.
+            </p>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {team.map((member: TeamMemberData) => (
+              <TeamMember key={member.name} member={member} />
+            ))}
+          </div>
+        )}
+
+        <section className="mt-16" aria-labelledby="team-collaborators-map-heading">
+          <div className="mb-8 text-center">
+            <h2
+              id="team-collaborators-map-heading"
+              className="text-3xl font-bold text-slate-900 dark:text-white"
+            >
+              Collaborators map
+            </h2>
+            <p className="mx-auto mt-3 max-w-2xl text-slate-600 dark:text-slate-400">
+              Universities and research institutions connected through Google Scholar coauthors and JCU Research Online.
+            </p>
+            <p className="mt-3">
+              <Link
+                href="/collaborators"
+                className="text-blue-600 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300"
+              >
+                View the full collaborators directory
+              </Link>
+            </p>
+          </div>
+          <CollaboratorsMap />
+        </section>
+      </div>
     </main>
   )
 } 

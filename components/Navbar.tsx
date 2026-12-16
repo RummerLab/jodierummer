@@ -243,6 +243,14 @@ export default function Navbar() {
                     </div>
 
                     <Link
+                      href="/collaborators"
+                      className="block rounded-lg px-4 py-3.5 text-lg font-medium text-slate-900 hover:bg-slate-50 dark:text-slate-200 dark:hover:bg-slate-800/80 dark:hover:text-white"
+                      onClick={() => setMobileMenuOpen(false)}
+                    >
+                      Collaborators
+                    </Link>
+
+                    <Link
                       href="/media"
                       className="block rounded-lg px-4 py-3.5 text-lg font-medium text-slate-900 hover:bg-slate-50 dark:text-slate-200 dark:hover:bg-slate-800/80 dark:hover:text-white"
                       onClick={() => setMobileMenuOpen(false)}
