@@ -140,7 +140,14 @@ export default function CollaboratorsPage() {
         </section>
 
         <p className="mt-12 text-center text-sm text-slate-500 dark:text-slate-400">
-          RummerLab also maintains a collaborators directory at{' '}
+          Meet the research group on the{' '}
+          <Link
+            href="/team"
+            className="text-blue-600 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300"
+          >
+            Team
+          </Link>{' '}
+          page. RummerLab also maintains a collaborators directory at{' '}
           <Link
             href="https://rummerlab.com/collaborators"
             className="text-blue-600 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300"
