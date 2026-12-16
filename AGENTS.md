@@ -43,7 +43,7 @@ If you suspect a security issue, run `snyk test`.
 - Early returns, DRY, `handle` prefix on event handlers (`handleClick`).
 - Style with Tailwind. UI must work in light and dark modes, and on desktop, tablet, and mobile.
 - Use Radix primitives already in the project for accessible interactive UI.
-- Team data and featured papers come from RummerLab APIs (`https://rummerlab.com/api/scholar/ynWS968AAAAJ/team` and `https://rummerlab.com/api/papers`). Do not hardcode featured publications.
+- Team data, featured papers, and `/media` coverage come from RummerLab APIs (`https://rummerlab.com/api/scholar/ynWS968AAAAJ/team`, `https://rummerlab.com/api/papers`, and `https://rummerlab.com/api/media?site=jodierummer`). Do not hardcode featured publications or recent media cards. Keep TEDx / SciComm sections local.
 - Use `git mv` when moving files.
 - Complete the change: no TODOs or placeholders. File a GitHub issue for follow-up work instead of leaving TODO comments or README notes.
 
