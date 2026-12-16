@@ -433,7 +433,7 @@ export const CollaboratorsMap = () => {
             </ul>
           ) : (
             <p className="mt-4 text-sm text-slate-600 dark:text-slate-400">
-              See the regional collaborator lists below for people linked with this network.
+              See the collaborators directory for named collaborators in this network.
             </p>
           )}
         </div>

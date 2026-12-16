@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import Script from 'next/script'
-import { findRummerlabPaper, getRummerlabFeaturedPapers } from '@/lib/rummerlab-papers'
+import { findRummerlabPaper, getPaperDisplayTitle, getRummerlabPapers } from '@/lib/rummerlab-papers'
 
 export const metadata = {
     title: "Women in Science - Dr. Jodie Rummer",
@@ -80,8 +80,8 @@ const impactAreas = [
 ]
 
 export default async function WomenInSciencePage() {
-    const featuredPapers = await getRummerlabFeaturedPapers();
-    const genderEquityPaper = findRummerlabPaper(featuredPapers, 'spaet');
+    const papers = await getRummerlabPapers();
+    const genderEquityPaper = findRummerlabPaper(papers, 'spaet');
     return (
         <div className="bg-white dark:bg-slate-950">
             {/* Hero section */}
@@ -136,7 +136,7 @@ export default async function WomenInSciencePage() {
                                     rel="noopener noreferrer"
                                     className="hover:text-blue-600 dark:hover:text-blue-400"
                                 >
-                                    {genderEquityPaper.name}
+                                    {getPaperDisplayTitle(genderEquityPaper)}
                                 </Link>
                             </h3>
                             <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">

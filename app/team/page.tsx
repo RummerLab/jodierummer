@@ -106,7 +106,7 @@ export default async function TeamPage() {
   const team = await getTeamMembers();
 
   return (
-    <main className="bg-white dark:bg-slate-950">
+    <div className="bg-white dark:bg-slate-950">
       <div className="container mx-auto px-4 py-12">
         <h1 className="text-4xl font-bold mb-8 text-center text-slate-900 dark:text-white">Our Team</h1>
 
@@ -147,6 +147,6 @@ export default async function TeamPage() {
           <CollaboratorsMap />
         </section>
       </div>
-    </main>
+    </div>
   )
 } 

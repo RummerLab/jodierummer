@@ -8,7 +8,7 @@ Her research focuses on ecological, evolutionary, and conservation physiology in
 - [About](https://jodierummer.com/about): Biography and background
 - [Curriculum Vitae](https://jodierummer.com/about/cv): Academic CV and professional history
 - [Research](https://jodierummer.com/research): Research themes and projects on fish physiology and climate change
-- [Publications](https://jodierummer.com/publications): Published research and academic contributions
+- [Publications](https://jodierummer.com/publications): Published research and academic contributions (full list from RummerLab Scholar publications, with PDF links from `GET https://rummerlab.com/api/papers` when a hosted copy exists)
 - [Collaborators](https://jodierummer.com/collaborators): Universities and research partners, with an interactive map
 - [Team](https://jodierummer.com/team): Research team and collaborators
 - [Media](https://jodierummer.com/media): Media coverage, talks, and public engagement (recent coverage cards are loaded from RummerLab `GET https://rummerlab.com/api/media?site=jodierummer`)
