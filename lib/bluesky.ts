@@ -78,6 +78,7 @@ interface FeedEmbed {
     description: string;
     thumb?: string;
   };
+  media?: FeedEmbed;
   playlist?: string;
   thumbnail?: string;
   alt?: string;
@@ -140,32 +141,36 @@ const mapLiveFeedItem = (item: FeedItem): BlueskyPost | null => {
   if (record.reply) return null;
 
   const embed = item.post.embed;
+  const mediaEmbed =
+    embed?.$type === 'app.bsky.embed.recordWithMedia#view'
+      ? embed.media
+      : embed;
   const text = record.text || '';
   const isRepost = item.reason?.$type === 'app.bsky.feed.defs#reasonRepost';
 
   let external;
-  if (embed?.external?.uri) {
-    const uri = embed.external.uri;
+  if (mediaEmbed?.external?.uri) {
+    const uri = mediaEmbed.external.uri;
     if (!uri.includes('.bsky.social') && !uri.includes('bsky.app')) {
       external = {
         uri,
-        title: embed.external.title,
-        description: embed.external.description,
-        thumb: embed.external.thumb,
+        title: mediaEmbed.external.title,
+        description: mediaEmbed.external.description,
+        thumb: mediaEmbed.external.thumb,
       };
     }
   }
 
   let video;
-  if (embed?.$type === 'app.bsky.embed.video#view' && (embed.playlist || embed.alt)) {
+  if (mediaEmbed?.$type === 'app.bsky.embed.video#view' && mediaEmbed.playlist) {
     video = {
-      thumb: embed.thumbnail,
-      uri: embed.playlist || '',
-      title: embed.alt || 'Video',
+      thumb: mediaEmbed.thumbnail,
+      uri: mediaEmbed.playlist,
+      title: mediaEmbed.alt || 'Video',
     };
-    if (!video.uri) video = undefined;
   }
 
+  const aspectRatio = mediaEmbed?.aspectRatio ?? embed?.aspectRatio;
   const extractedUrl = external?.uri || extractUrl(text, record.facets);
 
   return {
@@ -182,13 +187,13 @@ const mapLiveFeedItem = (item: FeedItem): BlueskyPost | null => {
       handle: item.post.author.handle,
       did: item.post.author.did,
     },
-    ...(embed?.aspectRatio ? { aspectRatio: embed.aspectRatio } : {}),
-    ...(embed?.images || external || video
+    ...(aspectRatio ? { aspectRatio } : {}),
+    ...(mediaEmbed?.images || external || video
       ? {
           embed: {
-            ...(embed?.images
+            ...(mediaEmbed?.images
               ? {
-                  images: embed.images.map((image) => ({
+                  images: mediaEmbed.images.map((image) => ({
                     thumb: image.thumb,
                     fullsize: image.fullsize,
                     alt: image.alt || '',
@@ -224,6 +229,7 @@ const fetchLiveBlueskyPosts = async (): Promise<BlueskyPost[]> => {
   const response = await fetch(url, {
     headers: { Accept: 'application/json' },
     next: { revalidate: 86400 },
+    signal: AbortSignal.timeout(10000),
   });
 
   if (!response.ok) {
@@ -236,6 +242,57 @@ const fetchLiveBlueskyPosts = async (): Promise<BlueskyPost[]> => {
     .filter((post): post is BlueskyPost => post !== null);
 };
 
+const isLocalBlueskyAsset = (value?: string): value is string =>
+  typeof value === 'string' && value.startsWith('/images/bluesky/');
+
+const preserveCachedMedia = (
+  livePost: BlueskyPost,
+  cachedPost?: BlueskyPost,
+): BlueskyPost => {
+  if (!livePost.embed || !cachedPost?.embed) return livePost;
+
+  const cachedImages = cachedPost.embed.images;
+  const images = livePost.embed.images?.map((image, index) => {
+    const cachedImage = cachedImages?.[index];
+    if (!cachedImage) return image;
+    return {
+      ...image,
+      thumb: isLocalBlueskyAsset(cachedImage.thumb) ? cachedImage.thumb : image.thumb,
+      fullsize: isLocalBlueskyAsset(cachedImage.fullsize)
+        ? cachedImage.fullsize
+        : image.fullsize,
+    };
+  });
+
+  const external = livePost.embed.external
+    ? {
+        ...livePost.embed.external,
+        thumb: isLocalBlueskyAsset(cachedPost.embed.external?.thumb)
+          ? cachedPost.embed.external.thumb
+          : livePost.embed.external.thumb,
+      }
+    : undefined;
+
+  const video = livePost.embed.video
+    ? {
+        ...livePost.embed.video,
+        thumb: isLocalBlueskyAsset(cachedPost.embed.video?.thumb)
+          ? cachedPost.embed.video.thumb
+          : livePost.embed.video.thumb,
+      }
+    : undefined;
+
+  return {
+    ...livePost,
+    embed: {
+      ...livePost.embed,
+      ...(images ? { images } : {}),
+      ...(external ? { external } : {}),
+      ...(video ? { video } : {}),
+    },
+  };
+};
+
 const mergeLiveWithCache = (
   live: BlueskyPost[],
   cached: BlueskyPost[],
@@ -245,7 +302,7 @@ const mergeLiveWithCache = (
     merged.set(post.uri, post);
   }
   for (const post of live) {
-    merged.set(post.uri, post);
+    merged.set(post.uri, preserveCachedMedia(post, merged.get(post.uri)));
   }
 
   return [...merged.values()].toSorted(

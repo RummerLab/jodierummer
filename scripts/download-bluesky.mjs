@@ -60,20 +60,41 @@ const extractUrl = (text, facets) => {
   }
 };
 
+const IMAGE_EXTENSIONS = ['webp', 'jpg', 'png', 'gif'];
+
+const findExistingImage = async (basename) => {
+  for (const ext of IMAGE_EXTENSIONS) {
+    const filename = `${basename}.${ext}`;
+    if (await exists(path.join(IMAGE_DIR, filename))) {
+      return `/images/bluesky/${filename}`;
+    }
+  }
+  return undefined;
+};
+
 const downloadImage = async (url, basename) => {
   if (!url) return undefined;
-  const response = await fetch(url);
-  if (!response.ok) {
-    console.warn(`Failed to download ${url}: ${response.status}`);
+
+  const existing = await findExistingImage(basename);
+  if (existing) return existing;
+
+  try {
+    const response = await fetch(url, { signal: AbortSignal.timeout(15000) });
+    if (!response.ok) {
+      console.warn(`Failed to download ${url}: ${response.status}`);
+      return undefined;
+    }
+
+    const ext = extensionFromContentType(response.headers.get('content-type'), url);
+    const filename = `${basename}.${ext}`;
+    const dest = path.join(IMAGE_DIR, filename);
+    const buffer = Buffer.from(await response.arrayBuffer());
+    await writeFile(dest, buffer);
+    return `/images/bluesky/${filename}`;
+  } catch (error) {
+    console.warn(`Error downloading ${url}:`, error);
     return undefined;
   }
-
-  const ext = extensionFromContentType(response.headers.get('content-type'), url);
-  const filename = `${basename}.${ext}`;
-  const dest = path.join(IMAGE_DIR, filename);
-  const buffer = Buffer.from(await response.arrayBuffer());
-  await writeFile(dest, buffer);
-  return `/images/bluesky/${filename}`;
 };
 
 const mapFeedItem = async (item) => {
@@ -81,14 +102,18 @@ const mapFeedItem = async (item) => {
   const record = post.record ?? {};
   const isRepost = item.reason?.$type === 'app.bsky.feed.defs#reasonRepost';
   const embed = post.embed;
+  const mediaEmbed =
+    embed?.$type === 'app.bsky.embed.recordWithMedia#view'
+      ? embed.media
+      : embed;
   const postText = record.text || '';
   const rkey = slugFromUri(post.uri);
   const date = (record.createdAt || post.indexedAt || '').slice(0, 10) || 'undated';
 
   let images;
-  if (embed?.images?.length) {
+  if (mediaEmbed?.images?.length) {
     images = [];
-    for (const [index, image] of embed.images.entries()) {
+    for (const [index, image] of mediaEmbed.images.entries()) {
       const localFull = await downloadImage(
         image.fullsize,
         `${date}-${rkey}-${index + 1}-full`,
@@ -106,33 +131,37 @@ const mapFeedItem = async (item) => {
   }
 
   let external;
-  if (embed?.external?.uri) {
-    const uri = embed.external.uri;
+  if (mediaEmbed?.external?.uri) {
+    const uri = mediaEmbed.external.uri;
     if (!uri.includes('.bsky.social') && !uri.includes('bsky.app')) {
-      const localThumb = embed.external.thumb
-        ? await downloadImage(embed.external.thumb, `${date}-${rkey}-external`)
+      const localThumb = mediaEmbed.external.thumb
+        ? await downloadImage(mediaEmbed.external.thumb, `${date}-${rkey}-external`)
         : undefined;
       external = {
         uri,
-        title: embed.external.title || '',
-        description: embed.external.description || '',
-        thumb: localThumb || embed.external.thumb,
+        title: mediaEmbed.external.title || '',
+        description: mediaEmbed.external.description || '',
+        thumb: localThumb || mediaEmbed.external.thumb,
       };
     }
   }
 
   let video;
-  if (embed?.$type === 'app.bsky.embed.video#view' && (embed.playlist || embed.uri)) {
-    const localThumb = embed.thumbnail
-      ? await downloadImage(embed.thumbnail, `${date}-${rkey}-video`)
+  if (
+    mediaEmbed?.$type === 'app.bsky.embed.video#view' &&
+    (mediaEmbed.playlist || mediaEmbed.uri)
+  ) {
+    const localThumb = mediaEmbed.thumbnail
+      ? await downloadImage(mediaEmbed.thumbnail, `${date}-${rkey}-video`)
       : undefined;
     video = {
-      thumb: localThumb || embed.thumbnail,
-      uri: embed.playlist || embed.uri,
-      title: embed.alt || 'Video',
+      thumb: localThumb || mediaEmbed.thumbnail,
+      uri: mediaEmbed.playlist || mediaEmbed.uri,
+      title: mediaEmbed.alt || 'Video',
     };
   }
 
+  const aspectRatio = mediaEmbed?.aspectRatio ?? embed?.aspectRatio;
   const extractedUrl =
     external?.uri || extractUrl(postText, record.facets);
 
@@ -150,7 +179,7 @@ const mapFeedItem = async (item) => {
       handle: post.author.handle,
       did: post.author.did,
     },
-    ...(embed?.aspectRatio ? { aspectRatio: embed.aspectRatio } : {}),
+    ...(aspectRatio ? { aspectRatio } : {}),
     ...(images || external || video
       ? {
           embed: {
@@ -166,16 +195,22 @@ const mapFeedItem = async (item) => {
 
 const fetchAllFeedItems = async () => {
   const items = [];
+  const seenCursors = new Set();
   let cursor;
 
   do {
+    if (cursor) {
+      if (seenCursors.has(cursor)) break;
+      seenCursors.add(cursor);
+    }
+
     const url = new URL(API);
     url.searchParams.set('actor', ACTOR);
     url.searchParams.set('limit', String(PAGE_LIMIT));
     url.searchParams.set('filter', 'posts_no_replies');
     if (cursor) url.searchParams.set('cursor', cursor);
 
-    const response = await fetch(url);
+    const response = await fetch(url, { signal: AbortSignal.timeout(15000) });
     if (!response.ok) {
       throw new Error(`Bluesky feed request failed: ${response.status} ${response.statusText}`);
     }
@@ -197,6 +232,11 @@ const main = async () => {
     const posts = [];
     for (const item of feed) {
       posts.push(await mapFeedItem(item));
+    }
+
+    if (posts.length === 0 && (await exists(DATA_PATH))) {
+      console.warn('Bluesky feed returned 0 posts; keeping existing cache.');
+      return;
     }
 
     const payload = {

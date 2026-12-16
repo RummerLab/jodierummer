@@ -1,6 +1,6 @@
 {
   "actor": "physiologyfish.bsky.social",
-  "downloadedAt": "2026-12-16T01:09:13.024Z",
+  "downloadedAt": "2026-12-16T01:29:05.286Z",
   "total": 95,
   "posts": [
     {
@@ -90,6 +90,14 @@
       "author": {
         "handle": "physiologyfish.bsky.social",
         "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://open.spotify.com/episode/0V7q9E9JZ1iEwjVxnFX0Fw?si=83a1606645ed4171",
+          "title": "The zero-cost mystery: how epaulette sharks may be reproducing for free",
+          "description": "",
+          "thumb": "/images/bluesky/2026-01-07-3mbs77j5foc2g-external.webp"
+        }
       },
       "extractedUrl": "https://open.spotify.com/episode/0V7q9E9JZ1iEwjVxnFX0Fw?si=83a1606645ed4171"
     },
@@ -193,6 +201,13 @@
       "author": {
         "handle": "roguenoaa.altgov.info",
         "did": "did:plc:svj34lrorqjpxlgrcwo4blua"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://biologicaldiversity.org/w/news/press-releases/pacific-humpbacks-win-task-force-to-fight-deadly-entanglements-2025-10-31/",
+          "title": "Pacific Humpbacks Win Task Force to Fight Deadly Entanglements",
+          "description": "Center for Biological Diversity: Multi-Stakeholder Group to Recommend Plan for Curbing Whale Deaths"
+        }
       },
       "extractedUrl": "https://biologicaldiversity.org/w/news/press-releases/pacific-humpbacks-win-task-force-to-fight-deadly-entanglements-2025-10-31/"
     },
@@ -573,6 +588,15 @@
       "author": {
         "handle": "physiologyfish.bsky.social",
         "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-08-07-3lvrlnms7pc2t-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-08-07-3lvrlnms7pc2t-1-full.webp",
+            "alt": ""
+          }
+        ]
       }
     },
     {
@@ -656,6 +680,14 @@
         "handle": "wobbologist.bsky.social",
         "did": "did:plc:3go3bxhifewfxngtsnml5lal"
       },
+      "embed": {
+        "external": {
+          "uri": "https://link.springer.com/article/10.1007/s11160-025-09958-3",
+          "title": "Tonic immobility in cartilaginous fishes (Chondrichthyes): function, evolutionary history, and future directions - Reviews in Fish Biology and Fisheries",
+          "description": "Tonic immobility, a temporary cessation of voluntary movements, is a widespread phenomenon within the animal kingdom. While commonly regarded as an ‘anti-predator’ defence strategy, empirical evidence...",
+          "thumb": "/images/bluesky/2025-07-03-3lt3cwgsbcc2k-external.webp"
+        }
+      },
       "extractedUrl": "https://link.springer.com/article/10.1007/s11160-025-09958-3"
     },
     {
@@ -711,7 +743,15 @@
         "handle": "joeymaier.bsky.social",
         "did": "did:plc:36mxxuosy6yzegffe4mohgxr"
       },
-      "extractedUrl": "https://phys.org"
+      "embed": {
+        "external": {
+          "uri": "https://share.google/UNtr8XAP7cNBgFQsY",
+          "title": "Sharks freeze when you turn them upside down—and there's no good reason why",
+          "description": "Imagine watching your favorite nature documentary. The predator lunges rapidly from its hiding place, jaws wide open, and the prey … suddenly goes limp. It looks dead.",
+          "thumb": "/images/bluesky/2025-06-28-3lsokwjz5i22f-external.webp"
+        }
+      },
+      "extractedUrl": "https://share.google/UNtr8XAP7cNBgFQsY"
     },
     {
       "text": "More coverage, this time from SciTechDaily, of paper from Joel Gayford and @physiologyfish.bsky.social on #shark size/surface area  ratios\n\nscitechdaily.com/sharks-follo...",
@@ -726,6 +766,14 @@
       "author": {
         "handle": "joeymaier.bsky.social",
         "did": "did:plc:36mxxuosy6yzegffe4mohgxr"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://scitechdaily.com/sharks-follow-this-universal-math-rule-confirming-a-century-old-law-of-biology/",
+          "title": "Sharks Follow This Universal Math Rule, Confirming a Century-Old Law of Biology",
+          "description": "A new study has confirmed that sharks follow established patterns when it comes to body size, and this finding could change how scientists understand biological trends throughout the animal kingdom. F...",
+          "thumb": "/images/bluesky/2025-06-29-3lspuf33ba22a-external.webp"
+        }
       },
       "extractedUrl": "https://scitechdaily.com/sharks-follow-this-universal-math-rule-confirming-a-century-old-law-of-biology/"
     },
@@ -919,6 +967,15 @@
       "author": {
         "handle": "joeymaier.bsky.social",
         "did": "did:plc:36mxxuosy6yzegffe4mohgxr"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-06-18-3lrvvmtrur22c-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-06-18-3lrvvmtrur22c-1-full.webp",
+            "alt": "Picture showing the consistency of surface area to volume ratio in 54 different shark species"
+          }
+        ]
       }
     },
     {
@@ -1295,6 +1352,20 @@
       "author": {
         "handle": "physiologyfish.bsky.social",
         "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-03-20-3lksm4dppis2z-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-03-20-3lksm4dppis2z-1-full.webp",
+            "alt": ""
+          },
+          {
+            "thumb": "/images/bluesky/2025-03-20-3lksm4dppis2z-2-thumb.webp",
+            "fullsize": "/images/bluesky/2025-03-20-3lksm4dppis2z-2-full.webp",
+            "alt": ""
+          }
+        ]
       }
     },
     {
