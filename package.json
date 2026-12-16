@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
+    "download-bluesky": "node scripts/download-bluesky.mjs",
+    "prebuild": "node scripts/download-bluesky.mjs",
     "build": "next build && next-sitemap",
     "postbuild": "next-sitemap",
     "start": "next start",

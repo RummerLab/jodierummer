@@ -1,0 +1,2122 @@
+{
+  "actor": "physiologyfish.bsky.social",
+  "downloadedAt": "2026-12-16T01:09:13.024Z",
+  "total": 95,
+  "posts": [
+    {
+      "text": "🦈 Ep 3 Athletes of the Reef is out! New research led by Joel Gayford shows tonic immobility isn’t universal in sharks - for some species, “playing dead” may be a fatal mistake.\n\n🎙️ Spotify: open.spotify.com/episode/05xT...\n📄 Paper: doi.org/10.1007/s111...\n\n#SharkScience #MarineBiology \n📸 Rachel Moore",
+      "createdAt": "2026-02-04T00:56:33.768Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3mdyo5kbpjs22",
+      "cid": "bafyreid375dfwtgge6k7tyiumtfnwfeurv6q7r7eftfivj5rru7uugaqgi",
+      "indexedAt": "2026-02-04T00:56:44.150Z",
+      "replyCount": 1,
+      "repostCount": 2,
+      "likeCount": 20,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2026-02-04-3mdyo5kbpjs22-1-thumb.webp",
+            "fullsize": "/images/bluesky/2026-02-04-3mdyo5kbpjs22-1-full.webp",
+            "alt": ""
+          }
+        ]
+      },
+      "extractedUrl": "https://open.spotify.com/episode/05xTKDzttAw7kXqMESYYSp?si=x-6-eSudT3ycQKciKyZ1Uw"
+    },
+    {
+      "text": "🎧 Enjoying Athletes of the Reef? And the research?\nIf you’d like to support the science behind it, tax-deductible donations make a real difference for our #shark & #coralreef fish #conservation research. Funding is tough right now. Every bit helps. 🦈🌊\nrummerlab.com/donations\n\n#RummerLab #physioshark",
+      "createdAt": "2026-01-07T01:23:40.334Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3mbscmalhxk2g",
+      "cid": "bafyreidujk672ppsq247fowy3rdndd4j6jd7c6inedgqjgrbrtdn34wrqe",
+      "indexedAt": "2026-01-07T01:23:52.339Z",
+      "replyCount": 0,
+      "repostCount": 6,
+      "likeCount": 11,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2026-01-07-3mbscmalhxk2g-1-thumb.webp",
+            "fullsize": "/images/bluesky/2026-01-07-3mbscmalhxk2g-1-full.webp",
+            "alt": "Photo credit to Rachel Moore, adult blacktip reef sharks in Mo'orea, French Polynesia"
+          }
+        ]
+      },
+      "extractedUrl": "https://rummerlab.com/donations"
+    },
+    {
+      "text": "Some newborn sharks have a belly button... but it heals! What can this teach us about injury healing, especially w/ ocean warming? New study by @shamildebaere.bsky.social & #physioshark team published in J. Fish Bio.\n\nEp 002 \"Athletes of the Reef\" \n🎧 open.spotify.com/episode/4IdN...\n\n#sharkresearch",
+      "createdAt": "2026-01-07T00:28:12.255Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3mbs7j2okss2g",
+      "cid": "bafyreiexlxqokbigqwmjuatmb57kvq6b5khtnvazsr2gysdo5gpgm3gupy",
+      "indexedAt": "2026-01-07T00:28:17.137Z",
+      "replyCount": 0,
+      "repostCount": 3,
+      "likeCount": 16,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://open.spotify.com/episode/4IdNdbeErmBprU2Ml2IMna?si=5dc0b75ceb9c4156",
+          "title": "Baby sharks, belly buttons, and the science of invincibility",
+          "description": "",
+          "thumb": "/images/bluesky/2026-01-07-3mbs7j2okss2g-external.webp"
+        }
+      },
+      "extractedUrl": "https://open.spotify.com/episode/4IdNdbeErmBprU2Ml2IMna?si=5dc0b75ceb9c4156"
+    },
+    {
+      "text": "Dr Carolyn Wheeler did excellent work w/this project during her PhD at @jcuofficial.bsky.social - interesting findings! Have a listen to the episode on our \"Athletes of the Reef\" podcast\n\n🎧 open.spotify.com/episode/0V7q... 🦈\n\n#sharkconservation #sharkresearch #walkingsharks  #RummerLab #physioshark",
+      "createdAt": "2026-01-07T00:22:51.877Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3mbs77j5foc2g",
+      "cid": "bafyreiamdovxpgnnif372nwwdm5mhcprzlss42qksdfilxkk5vf3g3ecvi",
+      "indexedAt": "2026-01-07T00:22:58.333Z",
+      "replyCount": 0,
+      "repostCount": 2,
+      "likeCount": 7,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "extractedUrl": "https://open.spotify.com/episode/0V7q9E9JZ1iEwjVxnFX0Fw?si=83a1606645ed4171"
+    },
+    {
+      "text": "New #podcast episode alert! “The zero-cost mystery: how epaulette sharks may be reproducing for free” is now live on Athletes of the Reef. Surprising results from a recent study led by Dr Carolyn Wheeler! #sharkscience #reproduction #conservation \n🎧 Listen → open.spotify.com/episode/0V7q...",
+      "createdAt": "2025-12-09T05:05:33.929Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3m7jrid2em22u",
+      "cid": "bafyreidcdv553zbsrfcgs34ka233vuurjmgh7ygdnvokri2yvj7h3azve4",
+      "indexedAt": "2025-12-09T05:05:40.833Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 3,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://open.spotify.com/episode/0V7q9E9JZ1iEwjVxnFX0Fw?si=HKDxtig6TE-Dfxz8_trNAA",
+          "title": "The zero-cost mystery: how epaulette sharks may be reproducing for free",
+          "description": "",
+          "thumb": "/images/bluesky/2025-12-09-3m7jrid2em22u-external.webp"
+        }
+      },
+      "extractedUrl": "https://open.spotify.com/episode/0V7q9E9JZ1iEwjVxnFX0Fw?si=HKDxtig6TE-Dfxz8_trNAA"
+    },
+    {
+      "text": "We need more kids like this!",
+      "createdAt": "2025-11-20T06:21:42.763Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3m624uyhukk2s",
+      "cid": "bafyreie4zwrragdmgsru3erwiyax2aebvzrjpynhyljaeoakxib6jeyyja",
+      "indexedAt": "2025-11-20T06:21:43.829Z",
+      "replyCount": 1,
+      "repostCount": 1,
+      "likeCount": 3,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      }
+    },
+    {
+      "text": "Marine wildlife fleeing to poles due to global heating as Australian oceans face ‘uncharted’ future. The rules that we’ve been relying on for ocean protection and conservation… they’re going to have to evolve.\n\nwww.theguardian.com/environment/...",
+      "createdAt": "2025-11-20T06:20:49.275Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3m624tfhl5s2s",
+      "cid": "bafyreifhwng4ymtxpixl6x2bhjvgh5u5wjh5dnypwzkocizsr47uda3f54",
+      "indexedAt": "2025-11-20T06:20:54.331Z",
+      "replyCount": 0,
+      "repostCount": 21,
+      "likeCount": 27,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.theguardian.com/environment/2025/oct/29/climate-change-global-heating-warming-oceans-uncharted-future-australia",
+          "title": "Marine wildlife fleeing to poles due to global heating as Australian oceans face ‘uncharted’ future",
+          "description": "From 2040 onwards the average year for marine ecosystems is likely to be more extreme than the worst years experienced up until 2015, researchers say",
+          "thumb": "/images/bluesky/2025-11-20-3m624tfhl5s2s-external.webp"
+        }
+      },
+      "extractedUrl": "https://www.theguardian.com/environment/2025/oct/29/climate-change-global-heating-warming-oceans-uncharted-future-australia"
+    },
+    {
+      "text": "At COP30 numbers are jaw-dropping: 1 in 25 participants is a fossil-fuel lobbyist. If change is going to come from within, then this isn’t a cameo, it’s control. We need institutional integrity & transparency - not just token seats at the table. www.theguardian.com/environment/...\n\n#ClimateAction",
+      "createdAt": "2025-11-16T21:24:31.670Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3m5rnho4psc2v",
+      "cid": "bafyreifztdihxejqtmpwipr7arnhan4hr5kdqppmvzdsbnt3i4ccju7lle",
+      "indexedAt": "2025-11-16T21:24:34.861Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 6,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.theguardian.com/environment/2025/nov/14/fossil-fuel-lobbyists-cop30",
+          "title": "Fossil fuel lobbyists outnumber all Cop30 delegations except Brazil, report says",
+          "description": "One in every 25 participants at 2025 UN climate summit is a fossil fuel lobbyist, according to Kick Big Polluters Out",
+          "thumb": "/images/bluesky/2025-11-16-3m5rnho4psc2v-external.webp"
+        }
+      },
+      "extractedUrl": "https://www.theguardian.com/environment/2025/nov/14/fossil-fuel-lobbyists-cop30"
+    },
+    {
+      "text": "“The National Marine Fisheries Service announced today that it will form a federal task force to curb Pacific humpback whale entanglements in fishing gear. Dozens of humpbacks are entangled off the Pacific Coast every year.”\n\nbiologicaldiversity.org/w/news/press...",
+      "createdAt": "2025-11-14T00:33:31.549Z",
+      "uri": "at://did:plc:svj34lrorqjpxlgrcwo4blua/app.bsky.feed.post/3m5kgmuc5ec2z",
+      "cid": "bafyreibbdsphwez5ni63tymtrax3bcnhlqjuvdqq326lhqswtwtn6xabgy",
+      "indexedAt": "2025-11-14T00:33:33.356Z",
+      "replyCount": 1,
+      "repostCount": 9,
+      "likeCount": 27,
+      "isRepost": true,
+      "author": {
+        "handle": "roguenoaa.altgov.info",
+        "did": "did:plc:svj34lrorqjpxlgrcwo4blua"
+      },
+      "extractedUrl": "https://biologicaldiversity.org/w/news/press-releases/pacific-humpbacks-win-task-force-to-fight-deadly-entanglements-2025-10-31/"
+    },
+    {
+      "text": "Australia is reshaping its national environment laws, but EPBC Act reforms still leave big gaps. Weak standards, political exemptions, & no accountability for climate impacts = risks for nature. Strong, enforceable protections matter - especially now. biodiversitycouncil.org.au/resources/ge...",
+      "createdAt": "2025-11-14T00:39:52.116Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3m5kgy7a4t223",
+      "cid": "bafyreidjn6jrkflyliuyntwsthz6rrprl6kumndrr4bcuh7nfe4eb3g5oy",
+      "indexedAt": "2025-11-14T00:39:58.058Z",
+      "replyCount": 0,
+      "repostCount": 5,
+      "likeCount": 5,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://biodiversitycouncil.org.au/resources/getting-the-epbc-act-right",
+          "title": "Getting the EPBC Act right | Biodiversity Council Australia",
+          "description": "Our factsheet outlines the strengths, weaknesses, and recommended improvements to the Australian Government’s proposed environmental law reforms.",
+          "thumb": "/images/bluesky/2025-11-14-3m5kgy7a4t223-external.webp"
+        }
+      },
+      "extractedUrl": "https://biodiversitycouncil.org.au/resources/getting-the-epbc-act-right"
+    },
+    {
+      "text": "Heartbreaking loss: juvenile humpback whale (~8m) entangled & drowned in shark net off NSW coast. Shark nets don’t necessarily do what we assume -- protect beach-goers -- and pose serious risks to sharks, whales, dolphins, turtles, and other non-target animals.\n\nwww.theguardian.com/environment/...",
+      "createdAt": "2025-10-29T03:49:10.199Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3m4ck3xrcqs22",
+      "cid": "bafyreigqgmv4fjodse2jy7ewesdwjilefh2si3lz75lovvogvr72tdamvy",
+      "indexedAt": "2025-10-29T03:49:15.854Z",
+      "replyCount": 1,
+      "repostCount": 6,
+      "likeCount": 20,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.theguardian.com/environment/2025/oct/29/humpback-whale-calf-dies-off-nsw-coast-while-entangled-in-shark-net",
+          "title": "Juvenile humpback whale dies off NSW coast while entangled in shark net",
+          "description": "It is the first whale to have died out of 15 entangled in shark nets on Australia’s east coast so far this year",
+          "thumb": "/images/bluesky/2025-10-29-3m4ck3xrcqs22-external.webp"
+        }
+      },
+      "extractedUrl": "https://www.theguardian.com/environment/2025/oct/29/humpback-whale-calf-dies-off-nsw-coast-while-entangled-in-shark-net"
+    },
+    {
+      "text": "Great Barrier Reef was saved - for a while \n@physiologyfish.bsky.social \n@profterryhughes.bsky.social \n@learnfromnature.bsky.social",
+      "createdAt": "2025-10-15T16:39:23.889Z",
+      "uri": "at://did:plc:543hbqrcond6enmdxxd7kqbn/app.bsky.feed.post/3m3aome4sd22l",
+      "cid": "bafyreifz5xye5jjomr6ki7iaqknac4kpfyzmcf34df4b7lld5eibz7nwpy",
+      "indexedAt": "2025-10-15T16:39:25.521Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 3,
+      "isRepost": true,
+      "author": {
+        "handle": "naee-uk.bsky.social",
+        "did": "did:plc:543hbqrcond6enmdxxd7kqbn"
+      }
+    },
+    {
+      "text": "You can have your (crab)cake & eat it too! Well said! #sustainabilitypossibilities 🦀🐟🐠🐡🍤🎣",
+      "createdAt": "2025-09-26T02:04:08.773Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lzpets2cgc2f",
+      "cid": "bafyreibplb6zxttmia3u5vgf76yjxw57lzphhnu6ci6stgwo7k5lwabliq",
+      "indexedAt": "2025-09-26T02:04:10.049Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 1,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      }
+    },
+    {
+      "text": "But dozens of Australian scientists, including some of the country’s top climate researchers, wrote Albanese this week expressing dismay at the target, imploring the government “to go further”.\n\nwww.theguardian.com/world/2025/s...\n\n@australia.theguardian.com @euanritchie.bsky.social \n#climatecrisis",
+      "createdAt": "2025-09-25T06:58:01.325Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lznesecdic22",
+      "cid": "bafyreibtj6myhxb4fwxpkghzpzoi5i73e4op4mhs4xarkkkg6tuhlrxnyu",
+      "indexedAt": "2025-09-25T06:58:07.556Z",
+      "replyCount": 0,
+      "repostCount": 4,
+      "likeCount": 13,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.theguardian.com/world/2025/sep/25/unite-to-end-wars-and-tackle-climate-crisis-australian-pm-tells-un-in-veiled-swipe-at-us-isolationism",
+          "title": "Unite to end wars and tackle climate crisis, Australian PM tells UN in veiled swipe at US isolationism",
+          "description": "Australia’s prime minister Anthony Albanese also resurrects bid for temporary seat on UN security council",
+          "thumb": "/images/bluesky/2025-09-25-3lznesecdic22-external.webp"
+        }
+      },
+      "extractedUrl": "https://www.theguardian.com/world/2025/sep/25/unite-to-end-wars-and-tackle-climate-crisis-australian-pm-tells-un-in-veiled-swipe-at-us-isolationism"
+    },
+    {
+      "text": "We’re back in the shark nurseries next week 🦈\nEarly support helps most — grab a tee/singlet/jumper/hoodie (order-on-demand). 100% of profits fund shark science, students, outreach & advocacy. Ships worldwide.\n\nShop: www.bonfire.com/physioshark-...\n\n#Physioshark #SharkScience",
+      "createdAt": "2025-09-25T05:22:01.788Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lzn7gpl7n222",
+      "cid": "bafyreierpyk6sbcdw5siwnjadspsr6p37bpwel6llanwm4r37hlrpddnce",
+      "indexedAt": "2025-09-25T05:22:08.553Z",
+      "replyCount": 0,
+      "repostCount": 2,
+      "likeCount": 3,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.bonfire.com/physioshark-sharks-in-a-changing-world/?utm_source=copy_link&utm_medium=campaign_details_share&utm_campaign=physioshark-sharks-in-a-changing-world&utm_content=default",
+          "title": "Science for sharks, resilience for reefs | Bonfire",
+          "description": "Empowering shark science: fieldwork, student support, data, & evidence-based ocean policy.. When you grab a tee, singlet, jumper, or hoodie, 100% of profits goes straight...",
+          "thumb": "/images/bluesky/2025-09-25-3lzn7gpl7n222-external.webp"
+        }
+      },
+      "extractedUrl": "https://www.bonfire.com/physioshark-sharks-in-a-changing-world/?utm_source=copy_link&utm_medium=campaign_details_share&utm_campaign=physioshark-sharks-in-a-changing-world&utm_content=default"
+    },
+    {
+      "text": "Half a century ago, the Great Barrier Reef was to be drilled for oil. It was saved – for a time\ntheconversation.com/half-a-centu...",
+      "createdAt": "2025-09-10T06:11:46.874Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lyhl7uhjpc2b",
+      "cid": "bafyreif3a7rk3xktps4uht72btgzx56kt3kgyn43dmfhjxfrpqxc2h4p4u",
+      "indexedAt": "2025-09-10T06:11:54.205Z",
+      "replyCount": 0,
+      "repostCount": 2,
+      "likeCount": 2,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://theconversation.com/half-a-century-ago-the-great-barrier-reef-was-to-be-drilled-for-oil-it-was-saved-for-a-time-262710?utm_source=bluesky&utm_medium=bylineblueskybutton",
+          "title": "Half a century ago, the Great Barrier Reef was to be drilled for oil. It was saved – for a time",
+          "description": "In the late 1960s, oil and gas companies began exploring the Great Barrier Reef for oil. It took  campaigners, unionists and a royal commission to protect the reef.",
+          "thumb": "/images/bluesky/2025-09-10-3lyhl7uhjpc2b-external.webp"
+        }
+      },
+      "extractedUrl": "https://theconversation.com/half-a-century-ago-the-great-barrier-reef-was-to-be-drilled-for-oil-it-was-saved-for-a-time-262710?utm_source=bluesky&utm_medium=bylineblueskybutton"
+    },
+    {
+      "text": "Eight of the top 10 online shows are spreading climate misinformation  yaleclimateconnections.org/2025/04/eigh...",
+      "createdAt": "2025-09-09T22:16:35.992Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lygqo6eii22p",
+      "cid": "bafyreidgogpqdkpxnsrz5qmg4dvkxekgvbdphwczgq4dijjlf2cwoblpai",
+      "indexedAt": "2025-09-09T22:16:42.107Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 2,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://yaleclimateconnections.org/2025/04/eight-of-the-top-10-online-shows-are-spreading-climate-misinformation/",
+          "title": "Eight of the top 10 online shows are spreading climate misinformation  » Yale Climate Connections",
+          "description": "Often backed by large advertising budgets, a new breed of climate denial is gaining popularity.",
+          "thumb": "/images/bluesky/2025-09-09-3lygqo6eii22p-external.webp"
+        }
+      },
+      "extractedUrl": "https://yaleclimateconnections.org/2025/04/eight-of-the-top-10-online-shows-are-spreading-climate-misinformation/"
+    },
+    {
+      "text": "50 years of the Great Barrier Reef Marine Park Act… what were the initial drivers? What does it mean now in a time of 30 by 30? theconversation.com/half-a-centu...",
+      "createdAt": "2025-09-06T04:56:10.962Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3ly5f4yti5c2t",
+      "cid": "bafyreiaevjqfjprf6jecj2mg23tlrcurpwcafe3k3nkuz5i4yziw2nk32m",
+      "indexedAt": "2025-09-06T04:56:22.505Z",
+      "replyCount": 0,
+      "repostCount": 7,
+      "likeCount": 19,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://theconversation.com/half-a-century-ago-the-great-barrier-reef-was-to-be-drilled-for-oil-it-was-saved-for-a-time-262710?utm_medium=article_clipboard_share&utm_source=theconversation.com",
+          "title": "Half a century ago, the Great Barrier Reef was to be drilled for oil. It was saved – for a time",
+          "description": "In the late 1960s, oil and gas companies began exploring the Great Barrier Reef for oil. It took  campaigners, unionists and a royal commission to protect the reef.",
+          "thumb": "/images/bluesky/2025-09-06-3ly5f4yti5c2t-external.webp"
+        }
+      },
+      "extractedUrl": "https://theconversation.com/half-a-century-ago-the-great-barrier-reef-was-to-be-drilled-for-oil-it-was-saved-for-a-time-262710?utm_medium=article_clipboard_share&utm_source=theconversation.com"
+    },
+    {
+      "text": "Baby shark season is nearly here 🌊🦈\nSince 2013 Physioshark has built a 12-year dataset (~1800 pups). Support climate change research on reef shark nurseries, student training, outreach, & advocacy. Tees, singlets, hoodies. 100% profits to the lab. \nShop: shorturl.at/SKFfX\n#Physioshark #SharkScience",
+      "createdAt": "2025-09-04T05:16:12.175Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lxyfcxials22",
+      "cid": "bafyreifqlqbipdmpxi74cgtz2s4vrfavsydqjqa5o2dfsifpncg4mqbx4m",
+      "indexedAt": "2025-09-04T05:16:25.205Z",
+      "replyCount": 0,
+      "repostCount": 0,
+      "likeCount": 3,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-09-04-3lxyfcxials22-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-09-04-3lxyfcxials22-1-full.webp",
+            "alt": ""
+          },
+          {
+            "thumb": "/images/bluesky/2025-09-04-3lxyfcxials22-2-thumb.webp",
+            "fullsize": "/images/bluesky/2025-09-04-3lxyfcxials22-2-full.webp",
+            "alt": ""
+          },
+          {
+            "thumb": "/images/bluesky/2025-09-04-3lxyfcxials22-3-thumb.webp",
+            "fullsize": "/images/bluesky/2025-09-04-3lxyfcxials22-3-full.webp",
+            "alt": ""
+          },
+          {
+            "thumb": "/images/bluesky/2025-09-04-3lxyfcxials22-4-thumb.webp",
+            "fullsize": "/images/bluesky/2025-09-04-3lxyfcxials22-4-full.webp",
+            "alt": ""
+          }
+        ]
+      },
+      "extractedUrl": "https://shorturl.at/SKFfX"
+    },
+    {
+      "text": "@bruceshark.bsky.social",
+      "createdAt": "2025-08-28T00:18:29.553Z",
+      "uri": "at://did:plc:5xtv7qtqx2whkwkdr3xy6poo/app.bsky.feed.post/3lxgbg64vvc2l",
+      "cid": "bafyreicpnxji2xqmuwmlimdicgpg45wftcyltahmuko4fnjj3zmgefyl3q",
+      "indexedAt": "2025-08-28T00:18:29.808Z",
+      "replyCount": 2,
+      "repostCount": 1,
+      "likeCount": 7,
+      "isRepost": true,
+      "author": {
+        "handle": "seakelpie.bsky.social",
+        "did": "did:plc:5xtv7qtqx2whkwkdr3xy6poo"
+      }
+    },
+    {
+      "text": "Friends, I am offering a free online 2-hour crash course in how to write and publish a scientific paper, perfect for early career scientists and students considering writing their first paper soon.\n\nAll information can be found in this link: \n\nwww.southernfriedscience.com/im-offering-... 🧪🌎🦑",
+      "createdAt": "2025-08-26T15:48:46.763Z",
+      "uri": "at://did:plc:b5ly66nko7iijwy2lktt3ctq/app.bsky.feed.post/3lxcuhsnh2k27",
+      "cid": "bafyreigthbgju4xzy6paespsxnrjs23y4tisfp6qbzztydfyjowzivk62a",
+      "indexedAt": "2025-08-26T15:48:45.010Z",
+      "replyCount": 1,
+      "repostCount": 72,
+      "likeCount": 108,
+      "isRepost": true,
+      "author": {
+        "handle": "whysharksmatter.bsky.social",
+        "did": "did:plc:b5ly66nko7iijwy2lktt3ctq"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.southernfriedscience.com/im-offering-a-free-online-crash-course-in-scientific-writing-and-publishing-heres-how-to-join/",
+          "title": "",
+          "description": ""
+        }
+      },
+      "extractedUrl": "https://www.southernfriedscience.com/im-offering-a-free-online-crash-course-in-scientific-writing-and-publishing-heres-how-to-join/"
+    },
+    {
+      "text": "Newborn reef sharks are ninja swimmers! 🥷🦈⚡️ Our latest study shows pups can dodge predators in under 20ms. A reminder of how amazing—and vulnerable—shark nursery habitats are. Read more via @jcuofficial.bsky.social : www.jcu.edu.au/news/release...",
+      "createdAt": "2025-08-27T01:17:51.722Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lxdubfswkk22",
+      "cid": "bafyreihosptjyotxlomq5yklf47tb54yuh6v43dou4tmhyocnstwky6ueq",
+      "indexedAt": "2025-08-27T01:17:57.506Z",
+      "replyCount": 0,
+      "repostCount": 11,
+      "likeCount": 43,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.jcu.edu.au/news/releases/2025/august/newborn-sharks-swim-like-ninjas-to-avoid-predator-attacks",
+          "title": "Newborn sharks swim like ‘ninjas’ to avoid predator attacks",
+          "description": "New research shows that baby blacktip reef sharks use warm waters to boost their escape performance from adult sharks, barracudas and other predators.",
+          "thumb": "/images/bluesky/2025-08-27-3lxdubfswkk22-external.webp"
+        }
+      },
+      "extractedUrl": "https://www.jcu.edu.au/news/releases/2025/august/newborn-sharks-swim-like-ninjas-to-avoid-predator-attacks"
+    },
+    {
+      "text": "Feeling incredibly proud to be featured in Cosmos Magazine in a piece by Dr Richard Musgrove on my journey in fish physiology, climate change, coral reefs, & sharks. Thanks to all the colleagues/students who make this work possible. 🌏🦈🪸\n\n🔗 cosmosmagazine.com/nature/marin...\n\n@jcuofficial.bsky.social",
+      "createdAt": "2025-08-18T04:25:29.250Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lwnkkmonbc2t",
+      "cid": "bafyreidp2qfl7xmyts5oxppvvfvn5b4w7l7guoefvvt3zsbpeepa27crje",
+      "indexedAt": "2025-08-18T04:25:35.405Z",
+      "replyCount": 0,
+      "repostCount": 2,
+      "likeCount": 11,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://cosmosmagazine.com/nature/marine-life/jodie-rummer-fish-physiology/",
+          "title": "Dream of breathing underwater inspired fish physiology career",
+          "description": "A gift of snorkelling gear and trip to Florida was all it took to hook 8-year-old Jodie Rummer, now renowned fish physiologist, into marine science.",
+          "thumb": "/images/bluesky/2025-08-18-3lwnkkmonbc2t-external.webp"
+        }
+      },
+      "extractedUrl": "https://cosmosmagazine.com/nature/marine-life/jodie-rummer-fish-physiology/"
+    },
+    {
+      "text": "Thanks for the shout out, and timely as I celebrate my 14-year anniversary as faculty at @jcuofficial.bsky.social !!! Inspire and be inspired. 🦈🪸🌏🌊",
+      "createdAt": "2025-08-18T04:19:38.942Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lwnka6m4lk2t",
+      "cid": "bafyreihecgmvaxznctj6ejrgv63w4iiui4lugteerz73wxod3uufpjsrni",
+      "indexedAt": "2025-08-18T04:19:41.003Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 5,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      }
+    },
+    {
+      "text": "Just out! @conphysjournal.bsky.social led by new PhD Dr José Trujillo w/ @physioshark - warmer waters (thermal sweet-spot) increased acceleration, agility, & response time in newborn blacktip reef sharks 🦈\n📄 academic.oup.com/conphys/arti...\n@universityofotago.bsky.social\n@jcuofficial.bsky.social",
+      "createdAt": "2025-08-07T01:48:47.311Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lvrmocajs22t",
+      "cid": "bafyreiebsea3ttfb6msm3xkmcfta2kocv46izy7y5vxsd66f5jvuhk2taa",
+      "indexedAt": "2025-08-07T01:48:57.910Z",
+      "replyCount": 0,
+      "repostCount": 9,
+      "likeCount": 25,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-08-07-3lvrmocajs22t-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-08-07-3lvrmocajs22t-1-full.webp",
+            "alt": ""
+          }
+        ]
+      },
+      "extractedUrl": "https://academic.oup.com/conphys/article/13/1/coaf045/8221927"
+    },
+    {
+      "text": "The Great Barrier Reef is a global icon & national treasure, but it's also a frontline casualty of climate change. What happens to the Reef is a warning signal for marine ecosystems globally. We still have time — but only if we act now. \n\n@jcuofficial.bsky.social \n📸 @physiologyfish.bsky.social",
+      "createdAt": "2025-08-07T01:30:31.040Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lvrlnms7pc2t",
+      "cid": "bafyreibpb36ohiq3jhok2eqzyywqm2lpbyi65wbgsyxockkm4mmklkqvma",
+      "indexedAt": "2025-08-07T01:30:40.309Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 8,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      }
+    },
+    {
+      "text": "Translating #Conservation research into meaningful action requires collaboration between multiple stakeholders 🤝. \n\nThis #Perspective includes case studies & guidance for co-produced research. #CoProduction\n\nWith emphasis on generating effective & inclusive outcomes. \n\n➡️ doi.org/10.1093/conp... 🌎\n🧵",
+      "createdAt": "2025-07-21T11:34:46.420Z",
+      "uri": "at://did:plc:vceki35z6632zzqbskvztvp7/app.bsky.feed.post/3luhvihq6jk2m",
+      "cid": "bafyreialyai4riggqwvivzrz6jephlxvnfgupor4kgadyb5hxzuaijuima",
+      "indexedAt": "2025-07-21T11:34:49.941Z",
+      "replyCount": 1,
+      "repostCount": 5,
+      "likeCount": 6,
+      "isRepost": true,
+      "author": {
+        "handle": "conphysjournal.bsky.social",
+        "did": "did:plc:vceki35z6632zzqbskvztvp7"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-07-21-3luhvihq6jk2m-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-07-21-3luhvihq6jk2m-1-full.webp",
+            "alt": "Graphic of shaking hands above quotation reading \"embracing co-production is increasingly regarded as the single-most important approach for generating actionable science to inform conservation\". "
+          }
+        ]
+      },
+      "extractedUrl": "https://doi.org/10.1093/conphys/coaf049"
+    },
+    {
+      "text": "New paper in Ecology & Evolution: analysed 187 species of rays & skates to explore patterns of sexual size dimorphism. Turns out SSD in rays doesn’t follow the same rules as in sharks.\n\n❓Differences in reproductive strategies❓\n\n🔗 doi.org/10.1002/ece3...\n\n#SharkScience  #Evolution #MarineBiology",
+      "createdAt": "2025-07-22T08:21:22.468Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3luk35ksf6c2n",
+      "cid": "bafyreihrroyk2tpyxnsxrync2hdxiafvok6jqi26bgynd7gxuetq5rk7ii",
+      "indexedAt": "2025-07-22T08:21:23.740Z",
+      "replyCount": 0,
+      "repostCount": 16,
+      "likeCount": 45,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "aspectRatio": {
+        "height": 2988,
+        "width": 5312
+      },
+      "embed": {
+        "video": {
+          "thumb": "/images/bluesky/2025-07-22-3luk35ksf6c2n-video.jpg",
+          "uri": "https://video.bsky.app/watch/did%3Aplc%3Aftzmzxttvbmykiklfxig7squ/bafkreif6doe422vuqytr53b2wp33jkeftdpt54n6tk545yfbi3tdckjasi/playlist.m3u8",
+          "title": "Video"
+        }
+      },
+      "extractedUrl": "https://doi.org/10.1002/ece3.71858"
+    },
+    {
+      "text": "Indeed... one of the many mysteries we still have to unravel! We're super happy to share this paper led by @jcuofficial.bsky.social PhD candidate Joel Gayford!",
+      "createdAt": "2025-07-11T07:09:48.822Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3ltobzhyfkc2y",
+      "cid": "bafyreifkd3rgysyiy5kqiy3awexcy6vfzxtdys2nktltetvutbgr7xqtsy",
+      "indexedAt": "2025-07-11T07:09:49.439Z",
+      "replyCount": 0,
+      "repostCount": 16,
+      "likeCount": 61,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      }
+    },
+    {
+      "text": "I love that not all #sharks even undergo TI (tonic immobility) because it makes it even more curious! There's so little info on all of this in general that any new info creates a lot of questions :)\n\n@physiologyfish.bsky.social \n\n🧪 🦈 🐟 🦑 \n\nRecent paper about this: link.springer.com/article/10.1...",
+      "createdAt": "2025-07-03T18:05:25.621Z",
+      "uri": "at://did:plc:3go3bxhifewfxngtsnml5lal/app.bsky.feed.post/3lt3cwgsbcc2k",
+      "cid": "bafyreiavirdquvjuhrudfw6vnjhwdas5qrzsvfzxyndktux6rucv7lwda4",
+      "indexedAt": "2025-07-03T18:05:27.538Z",
+      "replyCount": 1,
+      "repostCount": 7,
+      "likeCount": 22,
+      "isRepost": true,
+      "author": {
+        "handle": "wobbologist.bsky.social",
+        "did": "did:plc:3go3bxhifewfxngtsnml5lal"
+      },
+      "extractedUrl": "https://link.springer.com/article/10.1007/s11160-025-09958-3"
+    },
+    {
+      "text": "We are super proud of this paper led by @jcuofficial.bsky.social PhD student @joelgaylard.bsky.social - so cool that #sharks follow these centuries-old mathematical scaling 'rules' almost perfectly!!",
+      "createdAt": "2025-07-11T07:08:22.867Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3ltobwvzc3s2y",
+      "cid": "bafyreiaexxlywaikil2as7j4nzvthdepmpv6bkglckgmsfh754cvub2eay",
+      "indexedAt": "2025-07-11T07:08:23.839Z",
+      "replyCount": 0,
+      "repostCount": 3,
+      "likeCount": 8,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      }
+    },
+    {
+      "text": "Come along to the Atrium on Weds at #SEB2025 to meet the team! 👋\n\nWith @andreafuller.bsky.social @physiologyfish.bsky.social @kruthsatz.bsky.social @conphysjournal.bsky.social & more.\n\n@sebiology.bsky.social",
+      "createdAt": "2025-06-30T14:23:10.814Z",
+      "uri": "at://did:plc:vceki35z6632zzqbskvztvp7/app.bsky.feed.post/3lstf4be4qk27",
+      "cid": "bafyreigpf6cdygdo55s4diabvdvw7sz4n5d4lkoubu45ihzrfvvfd25kl4",
+      "indexedAt": "2025-06-30T14:23:13.744Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 4,
+      "isRepost": true,
+      "author": {
+        "handle": "conphysjournal.bsky.social",
+        "did": "did:plc:vceki35z6632zzqbskvztvp7"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-06-30-3lstf4be4qk27-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-06-30-3lstf4be4qk27-1-full.webp",
+            "alt": ""
+          }
+        ]
+      }
+    },
+    {
+      "text": "Further coverage - this time from phys.org - of the new paper from Joel Gayford and @physiologyfish.bsky.social that discusses why some (but not all) #sharks go into tonic immobility when flipped over \n\n share.google/UNtr8XAP7cNB...",
+      "createdAt": "2025-06-28T16:24:02.327Z",
+      "uri": "at://did:plc:36mxxuosy6yzegffe4mohgxr/app.bsky.feed.post/3lsokwjz5i22f",
+      "cid": "bafyreifdnlatwmwqi5dv6ubwnewhyxpbctzcpjsmsnr2rq2fqd2voon43y",
+      "indexedAt": "2025-06-28T16:24:04.440Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 6,
+      "isRepost": true,
+      "author": {
+        "handle": "joeymaier.bsky.social",
+        "did": "did:plc:36mxxuosy6yzegffe4mohgxr"
+      },
+      "extractedUrl": "https://phys.org"
+    },
+    {
+      "text": "More coverage, this time from SciTechDaily, of paper from Joel Gayford and @physiologyfish.bsky.social on #shark size/surface area  ratios\n\nscitechdaily.com/sharks-follo...",
+      "createdAt": "2025-06-29T04:45:53.399Z",
+      "uri": "at://did:plc:36mxxuosy6yzegffe4mohgxr/app.bsky.feed.post/3lspuf33ba22a",
+      "cid": "bafyreibhohpn3le4d3sw5e52erhauvcywt2kgzqzrsvk2hl4ovaqri6ina",
+      "indexedAt": "2025-06-29T04:45:56.238Z",
+      "replyCount": 0,
+      "repostCount": 2,
+      "likeCount": 7,
+      "isRepost": true,
+      "author": {
+        "handle": "joeymaier.bsky.social",
+        "did": "did:plc:36mxxuosy6yzegffe4mohgxr"
+      },
+      "extractedUrl": "https://scitechdaily.com/sharks-follow-this-universal-math-rule-confirming-a-century-old-law-of-biology/"
+    },
+    {
+      "text": "You know how a #shark goes immobile or \"tonic\" when flipped over on its back?  TIL that isn't true for all species. A new study from Joel Gayford and @physiologyfish.bsky.social says:\n\nthree different orders of shark..seem to have all lost the ability to go into tonic\n\nwww.jcu.edu.au/news/release...",
+      "createdAt": "2025-06-25T19:18:29.297Z",
+      "uri": "at://did:plc:36mxxuosy6yzegffe4mohgxr/app.bsky.feed.post/3lshdbpplrk2d",
+      "cid": "bafyreichejsyt4iv2iuquv2xatxcvtsyb7kmhuz43sye62ywiretdog5ka",
+      "indexedAt": "2025-06-25T19:18:32.747Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 4,
+      "isRepost": true,
+      "author": {
+        "handle": "joeymaier.bsky.social",
+        "did": "did:plc:36mxxuosy6yzegffe4mohgxr"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.jcu.edu.au/news/releases/2025/june/playing-dead-overrated-for-sharks,-rays?fbclid=IwY2xjawLJEh1leHRuA2FlbQIxMQABHpJsOf1pTULHpwgTorQ5T4dbqqpAikqitEsvDhuqe1sQVxtP4A13X4jv-dZ7_aem_Kqc-5ueU0hGFIe3wAkPIVA",
+          "title": "‘Playing dead’ overrated for sharks, rays",
+          "description": "‘Playing dead’ might be the key to survival for many species in the animal kingdom, but new research from James Cook University suggests it’s no great help for sharks and rays.",
+          "thumb": "/images/bluesky/2025-06-25-3lshdbpplrk2d-external.webp"
+        }
+      },
+      "extractedUrl": "https://www.jcu.edu.au/news/releases/2025/june/playing-dead-overrated-for-sharks,-rays?fbclid=IwY2xjawLJEh1leHRuA2FlbQIxMQABHpJsOf1pTULHpwgTorQ5T4dbqqpAikqitEsvDhuqe1sQVxtP4A13X4jv-dZ7_aem_Kqc-5ueU0hGFIe3wAkPIVA"
+    },
+    {
+      "text": "Some sharks freeze when you turn them upside down – and there’s no good reason why... anymore. New study 📄 theconversation.com/sharks-freez... by Gayford & Rummer at @jcuofficial.bsky.social \n#sharkscience #evolution",
+      "createdAt": "2025-06-24T00:32:55.687Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lsctw56gvk2u",
+      "cid": "bafyreidtkryd4g2kb2hfw2gypmvoe4chkyysmbmwuzys3coxhjy6jr7ikm",
+      "indexedAt": "2025-06-24T00:33:01.037Z",
+      "replyCount": 1,
+      "repostCount": 7,
+      "likeCount": 16,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://theconversation.com/sharks-freeze-when-you-turn-them-upside-down-and-theres-no-good-reason-why-259448?utm_source=bluesky&utm_medium=bylineblueskybutton",
+          "title": "Sharks freeze when you turn them upside down – and there’s no good reason why",
+          "description": "Rather than a clever survival tactic, tonic immobility might just be ‘evolutionary baggage’.",
+          "thumb": "/images/bluesky/2025-06-24-3lsctw56gvk2u-external.webp"
+        }
+      },
+      "extractedUrl": "https://theconversation.com/sharks-freeze-when-you-turn-them-upside-down-and-theres-no-good-reason-why-259448?utm_source=bluesky&utm_medium=bylineblueskybutton"
+    },
+    {
+      "text": "New @jcuofficial.bsky.social study — tonic immobility in sharks may be ancient evolutionary baggage — not a survival trick.\n📄 doi.org/10.1007/s111...\nSome sharks freeze when flipped over. Does it help them survive? Probably not. Maybe leftover from their ancient ancestors. #SharkScience #Evolution",
+      "createdAt": "2025-06-23T23:48:49.808Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lscrhbve4s22",
+      "cid": "bafyreifdaa5rznpzkkthtrpoicjzsskq4klbmrmtjteukp5r6l4qajfipy",
+      "indexedAt": "2025-06-23T23:49:01.137Z",
+      "replyCount": 0,
+      "repostCount": 0,
+      "likeCount": 2,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-06-23-3lscrhbve4s22-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-06-23-3lscrhbve4s22-1-full.webp",
+            "alt": ""
+          }
+        ]
+      },
+      "extractedUrl": "https://doi.org/10.1007/s11160-025-09958-3"
+    },
+    {
+      "text": "Great article written by Joel Gayford & @physiologyfish.bsky.social on our recent paper in Royal Society Open Science Journal using #3D models to study shark scaling.  Credit also to co-authors Johnson Martin & Andrew Chin as well.\ntheconversation.com/sharks-come-...",
+      "createdAt": "2025-06-21T07:00:21.235Z",
+      "uri": "at://did:plc:ijj6bemqpkgzealxt4ppzc3v/app.bsky.feed.post/3ls3y65hzek2e",
+      "cid": "bafyreibqh4kl4vyz2npjkyjbdo7r3qwt4oi3v4kesvsivqpgly2v7pqo6u",
+      "indexedAt": "2025-06-21T07:00:48.941Z",
+      "replyCount": 0,
+      "repostCount": 2,
+      "likeCount": 7,
+      "isRepost": true,
+      "author": {
+        "handle": "duncanirschick.bsky.social",
+        "did": "did:plc:ijj6bemqpkgzealxt4ppzc3v"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://theconversation.com/sharks-come-in-many-different-shapes-and-sizes-but-they-all-follow-a-centuries-old-mathematical-rule-259050?utm_source=clipboard&utm_medium=bylinecopy_url_button",
+          "title": "Sharks come in many different shapes and sizes. But they all follow a centuries-old mathematical rule",
+          "description": "A new study proves for the first time that the ‘two-thirds scaling law’ applies to large animals as well as small ones, offering key lessons for conversation.",
+          "thumb": "/images/bluesky/2025-06-21-3ls3y65hzek2e-external.webp"
+        }
+      },
+      "extractedUrl": "https://theconversation.com/sharks-come-in-many-different-shapes-and-sizes-but-they-all-follow-a-centuries-old-mathematical-rule-259050?utm_source=clipboard&utm_medium=bylinecopy_url_button"
+    },
+    {
+      "text": "",
+      "createdAt": "2025-06-22T05:34:42.746Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3ls6dtwikok27",
+      "cid": "bafyreidpb3inn76sggqmyfijvpzhcbcdfsuofjr33cawfzwuk6txobjtcq",
+      "indexedAt": "2025-06-22T05:34:43.038Z",
+      "replyCount": 0,
+      "repostCount": 2,
+      "likeCount": 5,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      }
+    },
+    {
+      "text": "New paper out today! 🦈\nWe tested whether blacktip reef shark dorsal fins are reliable for photo ID – they are!\n✅ Stable over time\n✅ Unique among individuals\n📍Long-term dataset from French Polynesia\nLed by Physioshark\n🔗 doi.org/10.1111/jfb....\n#SharkScience #MarineBiology\n@jcuofficial.bsky.social",
+      "createdAt": "2025-06-19T06:24:07.851Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lrwv7ju6yc2s",
+      "cid": "bafyreieymo42xg7mgde5p2j5pgbf342zf3ymsw5ckj7oasgonkny6aaa6m",
+      "indexedAt": "2025-06-19T06:24:09.842Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 6,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "aspectRatio": {
+        "height": 720,
+        "width": 1280
+      },
+      "embed": {
+        "video": {
+          "thumb": "/images/bluesky/2025-06-19-3lrwv7ju6yc2s-video.jpg",
+          "uri": "https://video.bsky.app/watch/did%3Aplc%3Aftzmzxttvbmykiklfxig7squ/bafkreihrqevyja4gqkzpzjqn4yb2yhqsxd722n4megiszfl5yaclzyosti/playlist.m3u8",
+          "title": "Video"
+        }
+      },
+      "extractedUrl": "http://doi.org/10.1111/jfb.70114"
+    },
+    {
+      "text": "This very likely has some important implications for reconstructing Carcharocles megalodon!",
+      "createdAt": "2025-06-18T20:44:22.813Z",
+      "uri": "at://did:plc:jbrsbffoezmffbocfqvtlvcy/app.bsky.feed.post/3lrvusuayf22o",
+      "cid": "bafyreieuqjkk63tu7fh5v3m4n23nuuujvlfdt4m7oh6377xbvu56rmhpni",
+      "indexedAt": "2025-06-18T20:44:23.245Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 10,
+      "isRepost": true,
+      "author": {
+        "handle": "coastalpaleo.bsky.social",
+        "did": "did:plc:jbrsbffoezmffbocfqvtlvcy"
+      }
+    },
+    {
+      "text": "🦈 #shark\n\nA new study from JCU researchers  Joel Gayford and  @physiologyfish.bsky.social has examined the surface area to volume ratio of 54 species of shark, finding that it tends to follow the same trend we expect to see for individual cells\n\nroyalsocietypublishing.org/doi/10.1098/...",
+      "createdAt": "2025-06-18T20:53:05.962Z",
+      "uri": "at://did:plc:36mxxuosy6yzegffe4mohgxr/app.bsky.feed.post/3lrvvch6bzs2c",
+      "cid": "bafyreihp77wk3zdzjcyznt5adn3vetrwhaq5b2b3jwgvqwh4tnxxbblzl4",
+      "indexedAt": "2025-06-18T20:53:05.364Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 3,
+      "isRepost": true,
+      "author": {
+        "handle": "joeymaier.bsky.social",
+        "did": "did:plc:36mxxuosy6yzegffe4mohgxr"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://royalsocietypublishing.org/doi/10.1098/rsos.242205",
+          "title": "",
+          "description": ""
+        }
+      },
+      "extractedUrl": "https://royalsocietypublishing.org/doi/10.1098/rsos.242205"
+    },
+    {
+      "text": "Further coverage, this time from The Conversation, of new paper Joel Gayford and @physiologyfish.bsky.social showing that \"sharks seem to converge on the same basic body plan when it comes to surface area and volume\"",
+      "createdAt": "2025-06-18T20:58:54.695Z",
+      "uri": "at://did:plc:36mxxuosy6yzegffe4mohgxr/app.bsky.feed.post/3lrvvmtrur22c",
+      "cid": "bafyreihtsaov7zzvge7htedjdhl5e5h7fzdafgnri3dsz5hzx63ozvvw7m",
+      "indexedAt": "2025-06-18T20:58:55.452Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 2,
+      "isRepost": true,
+      "author": {
+        "handle": "joeymaier.bsky.social",
+        "did": "did:plc:36mxxuosy6yzegffe4mohgxr"
+      }
+    },
+    {
+      "text": "Sharks: 450 million years of toothy excellence, still following a centuries-old geometry rule. Meanwhile, you’re still using that “passionate self-starter” line on your resume. \nExcellent shark content & summary of a new study!\n#OceanHoptimism #SharkMath #EvolutionaryFlex #UpdateYourResume",
+      "createdAt": "2025-06-18T02:14:48.902Z",
+      "uri": "at://did:plc:dlxtgefigsdyd4gluph6udwv/app.bsky.feed.post/3lrtwssgjes2a",
+      "cid": "bafyreie2mlozendweqylx4aulqssampt4cj2s22hssgsur6ogidfbbk6hm",
+      "indexedAt": "2025-06-18T02:14:49.247Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 2,
+      "isRepost": true,
+      "author": {
+        "handle": "oceanhoptimism.org",
+        "did": "did:plc:dlxtgefigsdyd4gluph6udwv"
+      }
+    },
+    {
+      "text": "Sharks come in many different shapes and sizes. But they all follow a centuries-old mathematical rule\ntheconversation.com/sharks-come-...",
+      "createdAt": "2025-06-18T01:49:00.788Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lrtvenzsd22r",
+      "cid": "bafyreickow6oavkaaltgvbjk32fykwgmscoiha2r3v2qkgywuerowaoa7y",
+      "indexedAt": "2025-06-18T01:49:06.550Z",
+      "replyCount": 1,
+      "repostCount": 4,
+      "likeCount": 10,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://theconversation.com/sharks-come-in-many-different-shapes-and-sizes-but-they-all-follow-a-centuries-old-mathematical-rule-259050?utm_source=bluesky&utm_medium=bylineblueskybutton",
+          "title": "Sharks come in many different shapes and sizes. But they all follow a centuries-old mathematical rule",
+          "description": "A new study proves for the first time that the ‘two-thirds scaling law’ applies to large animals as well as small ones, offering key lessons for conversation.",
+          "thumb": "/images/bluesky/2025-06-18-3lrtvenzsd22r-external.webp"
+        }
+      },
+      "extractedUrl": "https://theconversation.com/sharks-come-in-many-different-shapes-and-sizes-but-they-all-follow-a-centuries-old-mathematical-rule-259050?utm_source=bluesky&utm_medium=bylineblueskybutton"
+    },
+    {
+      "text": "Sharks just proved the 2/3 scaling law. 🦈📏 Using 3D modelling of 54 species, we found sharks follow the expected surface area-to-volume relationship almost perfectly — validating a key physiological theory.\r\n📄 doi.org/10.1098/rsos...\n\n📸 Rachel Moore\n📍 @jcuofficial.bsky.social \r\n#SharkScience #shark",
+      "createdAt": "2025-06-18T01:08:06.876Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lrtt3jsnnk2a",
+      "cid": "bafyreigyal7bzra5c4iedkwxpsdukvffyhnige7kwvs6klickrtcu3bwxu",
+      "indexedAt": "2025-06-18T01:08:16.253Z",
+      "replyCount": 0,
+      "repostCount": 7,
+      "likeCount": 25,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-06-18-3lrtt3jsnnk2a-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-06-18-3lrtt3jsnnk2a-1-full.webp",
+            "alt": ""
+          }
+        ]
+      },
+      "extractedUrl": "https://doi.org/10.1098/rsos.242205"
+    },
+    {
+      "text": "#sharks #conservation",
+      "createdAt": "2025-05-17T01:00:56.833Z",
+      "uri": "at://did:plc:qc3lxukxnd6j6lxyrvbdqnp6/app.bsky.feed.post/3lpddrawhzc2p",
+      "cid": "bafyreig3ieunid5z2p4xxiku2wtmxwuvjdvgyy3muooq6okqjrxng3yxzq",
+      "indexedAt": "2025-05-17T01:00:57.847Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 2,
+      "isRepost": true,
+      "author": {
+        "handle": "coupdegraz7.bsky.social",
+        "did": "did:plc:qc3lxukxnd6j6lxyrvbdqnp6"
+      }
+    },
+    {
+      "text": "New paper in Nature Ocean Sustainability! 🦈Sharks are among the most threatened vertebrates – our study maps research priorities + gaps to guide conservation action. Let’s do better for sharks.\n🔗📄https://www.nature.com/articles/s44183-025-00131-8\n#Sharks #Conservation",
+      "createdAt": "2025-05-17T00:57:09.607Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lpddkiaffc2u",
+      "cid": "bafyreigqtxpsyhn6jomxakywqam5cjw32jwz2zez5vopukaoqm2h7oja6q",
+      "indexedAt": "2025-05-17T00:57:16.352Z",
+      "replyCount": 0,
+      "repostCount": 16,
+      "likeCount": 37,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-05-17-3lpddkiaffc2u-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-05-17-3lpddkiaffc2u-1-full.webp",
+            "alt": ""
+          },
+          {
+            "thumb": "/images/bluesky/2025-05-17-3lpddkiaffc2u-2-thumb.webp",
+            "fullsize": "/images/bluesky/2025-05-17-3lpddkiaffc2u-2-full.webp",
+            "alt": ""
+          },
+          {
+            "thumb": "/images/bluesky/2025-05-17-3lpddkiaffc2u-3-thumb.webp",
+            "fullsize": "/images/bluesky/2025-05-17-3lpddkiaffc2u-3-full.webp",
+            "alt": ""
+          },
+          {
+            "thumb": "/images/bluesky/2025-05-17-3lpddkiaffc2u-4-thumb.webp",
+            "fullsize": "/images/bluesky/2025-05-17-3lpddkiaffc2u-4-full.webp",
+            "alt": ""
+          }
+        ]
+      },
+      "extractedUrl": "https://www.nature.com/articles/s44183-025-00131-8"
+    },
+    {
+      "text": "Friends of Dave Randall have organised a symposium, 5-6 July 2025, University of Antwerp, Belgium, to celebrate his life and career\nRegistration 300€, discounted to 50€ for the first 30 ECRs. Space for 100 attendees on a first come basis\nDeadline 5 June\ndaverandallsymposium.weebly.com",
+      "createdAt": "2025-05-12T17:17:23.349Z",
+      "uri": "at://did:plc:k45xahtmq3qsgaqpkcxfwohy/app.bsky.feed.post/3loyhyo3djk2o",
+      "cid": "bafyreidlwuf4mlexvagavomfegh5fejjkrwpe6jyicuu6dqkik27tsglie",
+      "indexedAt": "2025-05-12T17:17:24.449Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 3,
+      "isRepost": true,
+      "author": {
+        "handle": "jexpbiol.bsky.social",
+        "did": "did:plc:k45xahtmq3qsgaqpkcxfwohy"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-05-12-3loyhyo3djk2o-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-05-12-3loyhyo3djk2o-1-full.webp",
+            "alt": "A social media card with a cartoon image of Dave Randal on the left, with stairs behind him. The text on a grey background to the right reads: 'Respiration, Acid-Base Regulation, and Ionoregulation:\nCelebrating the Contributions of Dave Randall to Comparative Physiology\nJuly 5-6, 2025\nAntwerp, Belgium'"
+          }
+        ]
+      },
+      "extractedUrl": "https://daverandallsymposium.weebly.com"
+    },
+    {
+      "text": "Great interview with @physiologyfish.bsky.social including resilience of #sharks",
+      "createdAt": "2025-04-27T02:26:35.370Z",
+      "uri": "at://did:plc:cs5edvr6on3megvhygtg5gle/app.bsky.feed.post/3lnr77y77js2k",
+      "cid": "bafyreidjvpc4wjso6r3n2ljmz6hvjo7fun3y5eahyqjo7l7sk3rjbv5zwq",
+      "indexedAt": "2025-04-27T02:26:37.689Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 2,
+      "isRepost": true,
+      "author": {
+        "handle": "learnfromnature.bsky.social",
+        "did": "did:plc:cs5edvr6on3megvhygtg5gle"
+      }
+    },
+    {
+      "text": "The #RummerLab @physiologyfish.bsky.social @jcuofficial.bsky.social discusses how physiological research can drive smarter conservation strategies aimed at targeting the stress caused by climate change in their new JEB Perspective\n\njournals.biologists.com/jeb/article/...",
+      "createdAt": "2025-04-16T07:18:09.422Z",
+      "uri": "at://did:plc:k45xahtmq3qsgaqpkcxfwohy/app.bsky.feed.post/3lmw2f7qzpk2j",
+      "cid": "bafyreic247jipdimeakhvogu3hfhp4nqmd4hl25ix67hzrpvx26sjy4xzi",
+      "indexedAt": "2025-04-16T07:18:09.778Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 8,
+      "isRepost": true,
+      "author": {
+        "handle": "jexpbiol.bsky.social",
+        "did": "did:plc:k45xahtmq3qsgaqpkcxfwohy"
+      },
+      "extractedUrl": "https://journals.biologists.com/jeb/article/228/8/jeb249867/367710"
+    },
+    {
+      "text": "New from the RummerLab at @jcuofficial! Our latest @JEBiology paper explores how physiology 🧬🧪🔬👩🏻‍🔬 can drive smarter, climate-ready conservation. 🍃🌊Bridging lab science + real-world action! 🌏\n\n🔗📄Read it here: journals.biologists.com/jeb/article/...\n\n#conservation\n#climatecrisis\n#Ecophysiology",
+      "createdAt": "2025-04-15T23:47:22.528Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lmvb75tzqs25",
+      "cid": "bafyreiap5jgtlgwtcp5olwsnsaeec4pcmpucb7xjqoyrf4era7gllbz4gi",
+      "indexedAt": "2025-04-15T23:47:28.689Z",
+      "replyCount": 2,
+      "repostCount": 8,
+      "likeCount": 22,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-04-15-3lmvb75tzqs25-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-04-15-3lmvb75tzqs25-1-full.webp",
+            "alt": ""
+          },
+          {
+            "thumb": "/images/bluesky/2025-04-15-3lmvb75tzqs25-2-thumb.webp",
+            "fullsize": "/images/bluesky/2025-04-15-3lmvb75tzqs25-2-full.webp",
+            "alt": ""
+          },
+          {
+            "thumb": "/images/bluesky/2025-04-15-3lmvb75tzqs25-3-thumb.webp",
+            "fullsize": "/images/bluesky/2025-04-15-3lmvb75tzqs25-3-full.webp",
+            "alt": ""
+          }
+        ]
+      },
+      "extractedUrl": "https://journals.biologists.com/jeb/article/228/8/jeb249867/367710"
+    },
+    {
+      "text": "New #sharkscience from Alex McInturf, @physiologyfish.bsky.social and others.\nCan you use catch data to provide information on aggregation and group behaviour in sharks? Yes you can. Thoughtful article with a nice case study on the amazing blacktip reef shark\nonlinelibrary.wiley.com/doi/10.1002/...",
+      "createdAt": "2025-03-31T21:51:39.053Z",
+      "uri": "at://did:plc:i5sbm6at6w7i3ao5vxzglarr/app.bsky.feed.post/3llpdqg5cys2i",
+      "cid": "bafyreic2kyxozwgo3y5saoit4gkqvuzqshek4er25lp2yrl7yhex6jnxne",
+      "indexedAt": "2025-03-31T21:51:44.699Z",
+      "replyCount": 1,
+      "repostCount": 3,
+      "likeCount": 18,
+      "isRepost": true,
+      "author": {
+        "handle": "sharkcolin.bsky.social",
+        "did": "did:plc:i5sbm6at6w7i3ao5vxzglarr"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-03-31-3llpdqg5cys2i-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-03-31-3llpdqg5cys2i-1-full.webp",
+            "alt": ""
+          }
+        ]
+      },
+      "extractedUrl": "https://onlinelibrary.wiley.com/doi/10.1002/ece3.71107"
+    },
+    {
+      "text": "🦈 New paper in Ecology & Evolution 📑 via our Physioshark research (ongoing since 2013 in French Polynesia🌺)!\n\nFisheries catch data can be used to unravel elasmobranch aggregation dynamics, social structures, & group behaviours. Case study: newborn blacktip reef sharks.\n\n🔗 doi.org/10.1002/ece3...",
+      "createdAt": "2025-03-31T22:10:11.972Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3llperlhnwc2r",
+      "cid": "bafyreiem4gbibugucibmi2mo4al6q77425u2wn5gswrunctnwhalszp7ei",
+      "indexedAt": "2025-03-31T22:10:13.804Z",
+      "replyCount": 1,
+      "repostCount": 7,
+      "likeCount": 39,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "aspectRatio": {
+        "height": 2988,
+        "width": 5312
+      },
+      "embed": {
+        "video": {
+          "thumb": "/images/bluesky/2025-03-31-3llperlhnwc2r-video.jpg",
+          "uri": "https://video.bsky.app/watch/did%3Aplc%3Aftzmzxttvbmykiklfxig7squ/bafkreidhp7ibsfdcbxyivw6wlimwea4yovypj6hljwz4uqmfv4qo3mpjeq/playlist.m3u8",
+          "title": "Video"
+        }
+      },
+      "extractedUrl": "https://doi.org/10.1002/ece3.71107"
+    },
+    {
+      "text": "Neonatal sharks have a secret superpower: injury healing! 🦈💥 In my latest Outside @jexpbiol.bsky.social on @shamildebaere.bsky.social's study from @physiologyfish.bsky.social's lab at @jcuofficial.bsky.social see how temperature boosts healing and how this ability could improve fishing practices! 🌊",
+      "createdAt": "2025-03-31T13:25:46.788Z",
+      "uri": "at://did:plc:rctyt4i6yfg7i4n52ow24or7/app.bsky.feed.post/3llohhtwg752z",
+      "cid": "bafyreiae2m33iziye5zvjq7zdlntwxbbqjv7ommtqp4jxrvci7zle6y3tm",
+      "indexedAt": "2025-03-31T13:25:49.498Z",
+      "replyCount": 0,
+      "repostCount": 5,
+      "likeCount": 9,
+      "isRepost": true,
+      "author": {
+        "handle": "sarahyoungvee.bsky.social",
+        "did": "did:plc:rctyt4i6yfg7i4n52ow24or7"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://journals.biologists.com/jeb/article/228/7/jeb250296/367555/No-bandage-necessary-the-healing-power-of-baby",
+          "title": "No bandage necessary: the healing power of baby sharks",
+          "description": "Not all nurseries have a crib and rocking chair; some are underwater. Shark nurseries can be found in shallow pools among reef habitats. Several species of sharks give birth to their babies, which are...",
+          "thumb": "/images/bluesky/2025-03-31-3llohhtwg752z-external.webp"
+        }
+      },
+      "extractedUrl": "https://journals.biologists.com/jeb/article/228/7/jeb250296/367555/No-bandage-necessary-the-healing-power-of-baby"
+    },
+    {
+      "text": "New paper led by Alexandra McInturf & @physiologyfish.bsky.social \nWe present a methodological framework for analysing catch data to infer aggregation behaviour. We outline key metrics to explore and apply this framework in a case study of juvenile sharks. 🦈\n\nonlinelibrary.wiley.com/doi/10.1002/...",
+      "createdAt": "2025-03-31T18:44:01.640Z",
+      "uri": "at://did:plc:u73nojffbfubsqlfycez4vor/app.bsky.feed.post/3llozaw7fds22",
+      "cid": "bafyreic6cgftv7fmv5rgeclcrndolnb2bgmo4dfvv74scw2dhg4ly6bodu",
+      "indexedAt": "2025-03-31T18:44:08.259Z",
+      "replyCount": 0,
+      "repostCount": 6,
+      "likeCount": 13,
+      "isRepost": true,
+      "author": {
+        "handle": "sharkmourier.bsky.social",
+        "did": "did:plc:u73nojffbfubsqlfycez4vor"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-03-31-3llozaw7fds22-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-03-31-3llozaw7fds22-1-full.webp",
+            "alt": ""
+          }
+        ]
+      },
+      "extractedUrl": "https://onlinelibrary.wiley.com/doi/10.1002/ece3.71107"
+    },
+    {
+      "text": "One of my amazing PhD students (Joel Gayford) - grateful we can have a week of brainstorming with his secondary supervisor - @duncanirschick.bsky.social - nature therapy for the win!",
+      "createdAt": "2025-03-22T11:15:30.282Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lkxlymf6cc2x",
+      "cid": "bafyreihtuzmdp3abcpl7fjncnmjtqlrvlk6nxfjpvofe3aftnsd46zzgvm",
+      "indexedAt": "2025-03-22T11:15:37.751Z",
+      "replyCount": 1,
+      "repostCount": 1,
+      "likeCount": 12,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-03-22-3lkxlymf6cc2x-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-03-22-3lkxlymf6cc2x-1-full.webp",
+            "alt": ""
+          }
+        ]
+      }
+    },
+    {
+      "text": "We’re super lucky to have Prof @sjcfishy.bsky.social speaking with our JCU evidence & controversy in marine science class re: catch-and-release fishing today!",
+      "createdAt": "2025-03-20T23:31:31.535Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lktu6uvt6s2z",
+      "cid": "bafyreigylppyh4kofmobb7kcvmxaxv3jhy73wrluos6x6ejjlodpxxlcoy",
+      "indexedAt": "2025-03-20T23:31:33.457Z",
+      "replyCount": 0,
+      "repostCount": 0,
+      "likeCount": 2,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "aspectRatio": {
+        "height": 3840,
+        "width": 2160
+      },
+      "embed": {
+        "video": {
+          "thumb": "/images/bluesky/2025-03-20-3lktu6uvt6s2z-video.jpg",
+          "uri": "https://video.bsky.app/watch/did%3Aplc%3Aftzmzxttvbmykiklfxig7squ/bafkreicjfx4mqolpkyaxcj6lsyb2sbufhfgeazi4aqlr7d5z3qquaoskzq/playlist.m3u8",
+          "title": "Video"
+        }
+      }
+    },
+    {
+      "text": "Huge success… seminar and interactive workshop at JCU, full house for both!!!",
+      "createdAt": "2025-03-20T11:34:16.718Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lksm4dppis2z",
+      "cid": "bafyreictkdyg5fyzlgwnmpjz2zcvy5bq6766bh2ik2isfybsvwio4vcdiu",
+      "indexedAt": "2025-03-20T11:34:23.453Z",
+      "replyCount": 1,
+      "repostCount": 1,
+      "likeCount": 3,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      }
+    },
+    {
+      "text": "Very excited to be giving a seminar and workshop at James Cook University in Australia this Wed, March 19th and Th, March 20th!  Special thx to @physiologyfish.bsky.social and Joel Gayford for facilitating this seminar!",
+      "createdAt": "2025-03-16T20:15:35.043Z",
+      "uri": "at://did:plc:ijj6bemqpkgzealxt4ppzc3v/app.bsky.feed.post/3lkjhet7ipk2m",
+      "cid": "bafyreidw2t4zducwysibfknplg4fsb4jj4hsud2rtxhv6upzpxatqhbbq4",
+      "indexedAt": "2025-03-16T20:15:40.054Z",
+      "replyCount": 1,
+      "repostCount": 1,
+      "likeCount": 5,
+      "isRepost": true,
+      "author": {
+        "handle": "duncanirschick.bsky.social",
+        "did": "did:plc:ijj6bemqpkgzealxt4ppzc3v"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-03-16-3lkjhet7ipk2m-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-03-16-3lkjhet7ipk2m-1-full.webp",
+            "alt": ""
+          }
+        ]
+      }
+    },
+    {
+      "text": "We’re so excited to have you and honoured you are giving our visiting distinguished professor seminar at JCU this week!",
+      "createdAt": "2025-03-16T20:55:55.077Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lkjjmx4qgc2l",
+      "cid": "bafyreifky7uzlfj54uxuh6ox2uv3v2azsy33xexh4ui6jrtyh4yahcr6ge",
+      "indexedAt": "2025-03-16T20:55:55.955Z",
+      "replyCount": 1,
+      "repostCount": 2,
+      "likeCount": 3,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      }
+    },
+    {
+      "text": "The Trump administration’s interference in Australia’s universities is an attack on academic freedom, scientific integrity, & national sovereignty. Australia must not cave to ideological bullying from a disgraced US president.\n\n#standupforscience 🧬 🧪 🧫 🐠 \n\nwww.theguardian.com/australia-ne...",
+      "createdAt": "2025-03-14T12:47:33.106Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lkdnfto3ds2y",
+      "cid": "bafyreic4iun5mwilfj3mcundn2ludc2opipjfeexf2lyphg32dhvfsnx2u",
+      "indexedAt": "2025-03-14T12:47:37.555Z",
+      "replyCount": 0,
+      "repostCount": 0,
+      "likeCount": 6,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.theguardian.com/australia-news/2025/mar/14/australian-university-sector-accuses-trump-administration-of-blatant-interference-in-research?CMP=share_btn_url",
+          "title": "Trump administration accused of ‘blatant foreign interference’ in Australian universities over questionnaire on DEI and gender",
+          "description": "Researchers told to respond within 48 hours to more than 30 questions, including on DEI, gender and climate",
+          "thumb": "/images/bluesky/2025-03-14-3lkdnfto3ds2y-external.webp"
+        }
+      },
+      "extractedUrl": "https://www.theguardian.com/australia-news/2025/mar/14/australian-university-sector-accuses-trump-administration-of-blatant-interference-in-research?CMP=share_btn_url"
+    },
+    {
+      "text": "Interviewed w/ Oceanographic Magazine for #IWD2025 & feature on women in ocean science – my journey, incredible resilience of sharks, & why advocating for our oceans is more important than ever. 🌊🪸🦈\n\n🔗 Full interview: oceanographicmagazine.com/features/jod...\n\n#womeninstem #oceanconservation #sharks",
+      "createdAt": "2025-03-04T22:11:04.541Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3ljliac5otk2r",
+      "cid": "bafyreibm5fzp7lvorset7upm3xfis4c7c54wcvmt6diwoizy36w5tqy3i4",
+      "indexedAt": "2025-03-04T22:11:14.359Z",
+      "replyCount": 1,
+      "repostCount": 5,
+      "likeCount": 29,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://oceanographicmagazine.com/features/jodie-rummer-for-the-love-of-sharks/?fbclid=PAZXh0bgNhZW0CMTEAAaa8LUUfDVFQ2ZFGpnwGcJZuPdgm9vPlevCeiIpL6yvQR1CdxzdrG5ezo2k_aem_GnzuEU03j6nWrdPF3oW4EA",
+          "title": "Jodie Rummer: For the love of sharks - Oceanographic",
+          "description": "We chat to Dr Jodie Rummer, a marine biologist who investigates how climate change impacts the physiology of juvenile reef sharks.",
+          "thumb": "/images/bluesky/2025-03-04-3ljliac5otk2r-external.webp"
+        }
+      },
+      "extractedUrl": "https://oceanographicmagazine.com/features/jodie-rummer-for-the-love-of-sharks/?fbclid=PAZXh0bgNhZW0CMTEAAaa8LUUfDVFQ2ZFGpnwGcJZuPdgm9vPlevCeiIpL6yvQR1CdxzdrG5ezo2k_aem_GnzuEU03j6nWrdPF3oW4EA"
+    },
+    {
+      "text": "We're 4 weeks into trimester 1 at my Univ. A student emailed, addressing me as \"Sir\".🫠 Clearly this student has NOT been coming to class, because if they had, they'd know not to address me as \"Sir\". How should I respond? Bonus points for creativity. 🤔💡\n\n#AcademicLife #WomenInSTEM #ProfessorNotSir",
+      "createdAt": "2025-02-21T04:29:26.998Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3linxrten2g2r",
+      "cid": "bafyreifv6wmi2yas2bwo3xgxi5eirsf2d5nqg7rmbpaysyswhzzowcjtpa",
+      "indexedAt": "2025-02-21T04:29:34.255Z",
+      "replyCount": 3,
+      "repostCount": 0,
+      "likeCount": 18,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://media.tenor.com/H3BjYJ9l15QAAAAC/nope-kristen-bell.gif?hh=498&ww=498",
+          "title": "a woman in a black strapless dress is sitting down and says no sir",
+          "description": "ALT: a woman in a black strapless dress is sitting down and says no sir",
+          "thumb": "/images/bluesky/2025-02-21-3linxrten2g2r-external.webp"
+        }
+      },
+      "extractedUrl": "https://media.tenor.com/H3BjYJ9l15QAAAAC/nope-kristen-bell.gif?hh=498&ww=498"
+    },
+    {
+      "text": "🌏✨Amidst climate news doom & gloom, wins are happening. We should be talking about clean energy surges & policy breakthroughs. They're often overlooked in media but crucial for momentum.💡Hope fuels action. Celebrate climate wins. Push 4 more!💪\n🔗 tinyurl.com/464hwtu4\n#SustainableFuture #ClimateAction",
+      "createdAt": "2025-02-20T23:41:07.967Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3linhobq43k2r",
+      "cid": "bafyreifbk7tc5uvox5ysipen77tam2t23qstr5jcpa3ubs5k7fgamcburi",
+      "indexedAt": "2025-02-20T23:41:14.662Z",
+      "replyCount": 1,
+      "repostCount": 1,
+      "likeCount": 6,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://atmos.earth/climate-wins-are-happening-you-just-arent-hearing-about-them/?fbclid=PAZXh0bgNhZW0CMTEAAabB-qtQkFgKxib6l9ycxdxheLEHvx5THgHPTapPUv9zloM9M-B-LTycGjw_aem_QyJ_22IQ1pd6CAQr5OE-6g",
+          "title": "Climate Wins Are Happening, You Just Aren’t Hearing About Them | Atmos",
+          "description": "Research shows we’re drawn to bad news. Still, there are hard-fought climate victories worth celebrating in the United States and beyond.",
+          "thumb": "/images/bluesky/2025-02-20-3linhobq43k2r-external.webp"
+        }
+      },
+      "extractedUrl": "https://atmos.earth/climate-wins-are-happening-you-just-arent-hearing-about-them/?fbclid=PAZXh0bgNhZW0CMTEAAabB-qtQkFgKxib6l9ycxdxheLEHvx5THgHPTapPUv9zloM9M-B-LTycGjw_aem_QyJ_22IQ1pd6CAQr5OE-6g"
+    },
+    {
+      "text": "As usual, @albomp.bsky.social is making it worse…",
+      "createdAt": "2025-02-19T07:29:19.239Z",
+      "uri": "at://did:plc:nrk23x3bo3kief5ywy2cqfdi/app.bsky.feed.post/3lijavmqcsk24",
+      "cid": "bafyreid3zudaqkpjcritqdi2ryrb725blzz7fyt7gv7dwnfqy65xut5aze",
+      "indexedAt": "2025-02-19T07:29:20.852Z",
+      "replyCount": 3,
+      "repostCount": 8,
+      "likeCount": 22,
+      "isRepost": true,
+      "author": {
+        "handle": "euanritchie.bsky.social",
+        "did": "did:plc:nrk23x3bo3kief5ywy2cqfdi"
+      }
+    },
+    {
+      "text": "New potential shark nursery - part of @physioshark research, ongoing annually since 2013. How many baby blacktip reef sharks can you count?🦈\nProtecting them means safeguarding the future of these incredible predators & the reefs they support! 🩵💚💙 🎞️ by @orianeservant www.instagram.com/reel/DGPhmC2...",
+      "createdAt": "2025-02-19T05:41:39.396Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lij2v45pb22e",
+      "cid": "bafyreiepcyzb73qza2tzmthpr3eairlqj2ct6kucrxofbkmmzixoeqfwc4",
+      "indexedAt": "2025-02-19T05:41:40.751Z",
+      "replyCount": 1,
+      "repostCount": 4,
+      "likeCount": 20,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "aspectRatio": {
+        "height": 850,
+        "width": 510
+      },
+      "embed": {
+        "video": {
+          "thumb": "/images/bluesky/2025-02-19-3lij2v45pb22e-video.jpg",
+          "uri": "https://video.bsky.app/watch/did%3Aplc%3Aftzmzxttvbmykiklfxig7squ/bafkreiazkavspypdigl3elvlck6tziwb4v6jvhlwqu4d37d56fokzsw3su/playlist.m3u8",
+          "title": "Video"
+        }
+      },
+      "extractedUrl": "https://www.instagram.com/reel/DGPhmC2Ri2-/?igsh=cGRzY21mZmc2aHB2"
+    },
+    {
+      "text": "\"Now is the time for science, not silence.\" The war on science isn’t just politics, it’s our planet's future & the stakes have never been higher.🦈🪸🌊 As climate scientists, we must advocate & defend evidence-based policy.📄🌏  #ClimateAction #ScienceMatters www.science.org/doi/10.1126/... @science.org",
+      "createdAt": "2025-02-18T01:42:20.940Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lig52bffr22r",
+      "cid": "bafyreickvpckrvopndrthuxn7hc5p2vttdwqimlnxvct5utwye2saluw64",
+      "indexedAt": "2025-02-18T01:42:25.962Z",
+      "replyCount": 1,
+      "repostCount": 71,
+      "likeCount": 192,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.science.org/doi/10.1126/science.adt7194",
+          "title": "Scientists as political advocates",
+          "description": "Science, both teaching and doing, is under attack. The recent US presidential election of a person and platform with anti-science bias exemplifies this. The study of climate processes and patterns and...",
+          "thumb": "/images/bluesky/2025-02-18-3lig52bffr22r-external.webp"
+        }
+      },
+      "extractedUrl": "https://www.science.org/doi/10.1126/science.adt7194"
+    },
+    {
+      "text": "Today at JCU – Prof @euanritchie.bsky.social spoke w/ our “Evidence & Controversy in Marine Science“ MB5350 class today, #climatecrisis #biodiversitycrisis & reminded us: “From great challenges come great opportunities”",
+      "createdAt": "2025-02-14T05:21:17.447Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3li4hg3j4mk2z",
+      "cid": "bafyreiadvdh7lgh3n3t5vdjaqrxfdiwlpjzxmizphifglo3fvge2ph2cfq",
+      "indexedAt": "2025-02-14T05:21:24.654Z",
+      "replyCount": 1,
+      "repostCount": 3,
+      "likeCount": 6,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-02-14-3li4hg3j4mk2z-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-02-14-3li4hg3j4mk2z-1-full.webp",
+            "alt": ""
+          },
+          {
+            "thumb": "/images/bluesky/2025-02-14-3li4hg3j4mk2z-2-thumb.webp",
+            "fullsize": "/images/bluesky/2025-02-14-3li4hg3j4mk2z-2-full.webp",
+            "alt": ""
+          },
+          {
+            "thumb": "/images/bluesky/2025-02-14-3li4hg3j4mk2z-3-thumb.webp",
+            "fullsize": "/images/bluesky/2025-02-14-3li4hg3j4mk2z-3-full.webp",
+            "alt": ""
+          }
+        ]
+      }
+    },
+    {
+      "text": "What’s your take? One of our most provocative topics in “evidence & controversy in marine science” - shark mitigation issues in Australia and worldwide - expertly presented by @sawsharkman.bsky.social ￼\n\nThank you Dr Raoult! 🫶🏼🦈",
+      "createdAt": "2025-02-10T03:07:21.664Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lhs62w55k22u",
+      "cid": "bafyreicpktvouxxtzsyf4renrqebl3h4x5kqw4pfasdwr7jzapali3w2ky",
+      "indexedAt": "2025-02-10T03:07:23.053Z",
+      "replyCount": 1,
+      "repostCount": 1,
+      "likeCount": 3,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "aspectRatio": {
+        "height": 3840,
+        "width": 2160
+      },
+      "embed": {
+        "video": {
+          "thumb": "/images/bluesky/2025-02-10-3lhs62w55k22u-video.jpg",
+          "uri": "https://video.bsky.app/watch/did%3Aplc%3Aftzmzxttvbmykiklfxig7squ/bafkreie2s4r24a4nmxnn4inlf7dz7dfxa4i7hqz5cgpe5xz32wvygyacoa/playlist.m3u8",
+          "title": "Video"
+        }
+      }
+    },
+    {
+      "text": "Trump administration is systematically erasing climate crisis information from federal websites, leaving scientists bracing 'for the worst'. \n\n#ClimateCrisis\n#ScienceMatters\n#TruthOverPolitics\n#ProtectOurPlanet\n\nwww.theguardian.com/us-news/2025...",
+      "createdAt": "2025-02-05T01:15:14.494Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lhffhtckjc2y",
+      "cid": "bafyreifim5sek7dnmzdndqmxgo2sxbgxq66oukw6ritbs3v4k2vzk4re2e",
+      "indexedAt": "2025-02-05T01:15:19.466Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 9,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.theguardian.com/us-news/2025/feb/04/trump-climate-change-federal-websites?utm_campaign=feed&utm_medium=referral&utm_source=later-linkinbio",
+          "title": "Scientists brace ‘for the worst’ as Trump purges climate mentions from websites",
+          "description": "Trump administration pulling references online ‘won’t make crisis’ stop affecting Americans’ lives, say experts",
+          "thumb": "/images/bluesky/2025-02-05-3lhffhtckjc2y-external.webp"
+        }
+      },
+      "extractedUrl": "https://www.theguardian.com/us-news/2025/feb/04/trump-climate-change-federal-websites?utm_campaign=feed&utm_medium=referral&utm_source=later-linkinbio"
+    },
+    {
+      "text": "This op-ed from a first-year undergraduate absolutely NAILS IT about what's really at stake re: higher ed & science funding.\n\nSomeone give this guy a NYT column lol.\n\nwww.browndailyherald.com/article/2025...",
+      "createdAt": "2025-02-03T19:52:08.386Z",
+      "uri": "at://did:plc:c5xrowexysrnn6rn6piltqjz/app.bsky.feed.post/3lhccx5sohs2f",
+      "cid": "bafyreiezx7d22fnnwevnhohjjhfjg4zspkeilt5en5idmz4qdvus3oxwwm",
+      "indexedAt": "2025-02-03T19:52:11.048Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 6,
+      "isRepost": true,
+      "author": {
+        "handle": "davidimiller.bsky.social",
+        "did": "did:plc:c5xrowexysrnn6rn6piltqjz"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-02-03-3lhccx5sohs2f-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-02-03-3lhccx5sohs2f-1-full.webp",
+            "alt": "Except from the article saying: The Trump administration has readily embraced Vance’s anti-education agenda, as its directives seek to threaten the removal of federal financial assistance and grants in an effort to control universities. Trump has also continued his crusade against diversity, equity and inclusion efforts, especially those in higher education. The exact enforcement and implementation of these orders have not yet materialized, but it is certain that the White House is committed to restricting the autonomy of higher education through financial manipulation."
+          }
+        ]
+      },
+      "extractedUrl": "https://www.browndailyherald.com/article/2025/01/lair-28-trump-s-executive-orders-require-a-collective-response-in-higher-education"
+    },
+    {
+      "text": "When you only have 15 minutes to present your research:\nThere's lots of things they could know.\nLots they should know.\nBut you challenge is to narrow it down to what they MUST know.\nFrom: https://buff.ly/2OUX6Pp \n#PresentingYourResearch #PhDchat #ECRchat #postdoc",
+      "createdAt": "2025-01-31T12:00:20.118Z",
+      "uri": "at://did:plc:7ggpd4azre3l64esejkoybvc/app.bsky.feed.post/3lgzx6qsnq22o",
+      "cid": "bafyreiaw3i6lgt54xk5mfizyapjinxfql7bw4azqm5h4nrnycziksueibi",
+      "indexedAt": "2025-01-31T12:00:21.652Z",
+      "replyCount": 0,
+      "repostCount": 4,
+      "likeCount": 19,
+      "isRepost": true,
+      "author": {
+        "handle": "ithinkwellhugh.bsky.social",
+        "did": "did:plc:7ggpd4azre3l64esejkoybvc"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-01-31-3lgzx6qsnq22o-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-01-31-3lgzx6qsnq22o-1-full.webp",
+            "alt": ""
+          }
+        ]
+      },
+      "extractedUrl": "https://buff.ly/2OUX6Pp"
+    },
+    {
+      "text": "New paper from the #PhysioShark project led by @shamildebaere.bsky.social & @physiologyfish.bsky.social ‬\nDo minor injuries affect baby reef sharks? 🦈🩹\nLearn more about their healing super power 💪 & the influence of environmental factors on this process\nLink: onlinelibrary.wiley.com/doi/10.1111/...",
+      "createdAt": "2025-02-01T13:20:24.462Z",
+      "uri": "at://did:plc:u73nojffbfubsqlfycez4vor/app.bsky.feed.post/3lh4m4tskjk2s",
+      "cid": "bafyreicw53inj4xrpad2wwu3t2yngferq6ysnfwm7p4t35ed7pdevxjnim",
+      "indexedAt": "2025-02-01T13:20:26.859Z",
+      "replyCount": 1,
+      "repostCount": 13,
+      "likeCount": 24,
+      "isRepost": true,
+      "author": {
+        "handle": "sharkmourier.bsky.social",
+        "did": "did:plc:u73nojffbfubsqlfycez4vor"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-02-01-3lh4m4tskjk2s-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-02-01-3lh4m4tskjk2s-1-full.webp",
+            "alt": ""
+          }
+        ]
+      },
+      "extractedUrl": "https://onlinelibrary.wiley.com/doi/10.1111/jfb.16059"
+    },
+    {
+      "text": "New 📑 \nEvolution & Development - craniofacial adaptations for oophagy in embryonic lamniform #sharks - retained in adults, drives gigantism in filter-feeders like whale & basking sharks 🦈 Testing heterochrony hypothesis 🔗 onlinelibrary.wiley.com/doi/10.1111/...\n\n#evolution\n#Gigantism #MarineBiology",
+      "createdAt": "2025-02-01T11:52:56.898Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lh4hahdeik2n",
+      "cid": "bafyreihlld7yq3mmksbip4zcchongifkh3mcgnnwjjbascwu2wp43ahme4",
+      "indexedAt": "2025-02-01T11:53:00.350Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 14,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://onlinelibrary.wiley.com/doi/10.1111/ede.12496?af=R#SharkResearch",
+          "title": "Heterochrony and Oophagy Underlie the Evolution of Giant Filter‐Feeding Lamniform Sharks",
+          "description": "Retention of juvenile craniofacial characteristics by paedomorphosis (heterochrony) may have facilitated the evolution of gigantism in filter-feeding lamniform sharks, by increasing the efficiency of....",
+          "thumb": "/images/bluesky/2025-02-01-3lh4hahdeik2n-external.webp"
+        }
+      },
+      "extractedUrl": "https://onlinelibrary.wiley.com/doi/10.1111/ede.12496?af=R#SharkResearch"
+    },
+    {
+      "text": "❤️‍🩹🦈🩹New #physioshark paper  📑 out – “The costs and healing rates of minor injuries in neonatal reef sharks” 🔗 onlinelibrary.wiley.com/doi/10.1111/...\n\n@shamildebaere.bsky.social & our team!\n\n#sharks #Elasmobranch #SharkResearch #WoundHealing #SharkConservation #NeonatalSharks #SharkBiology",
+      "createdAt": "2025-02-01T11:03:09.707Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lh4ehgjmpk2n",
+      "cid": "bafyreidtwr3zg53kyjz7jblbzjcze6yos3oy5zjohqhx65gvx56fiomf2y",
+      "indexedAt": "2025-02-01T11:03:13.051Z",
+      "replyCount": 0,
+      "repostCount": 9,
+      "likeCount": 20,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://onlinelibrary.wiley.com/doi/10.1111/jfb.16059",
+          "title": "The costs and healing rates of minor injuries in neonatal reef sharks",
+          "description": "Elasmobranch fishes (i.e., sharks, skates, and rays) exhibit remarkable wound-healing capabilities and consistently maintain a high capacity for tissue regeneration throughout their lives. This high ...",
+          "thumb": "/images/bluesky/2025-02-01-3lh4ehgjmpk2n-external.webp"
+        }
+      },
+      "extractedUrl": "https://onlinelibrary.wiley.com/doi/10.1111/jfb.16059"
+    },
+    {
+      "text": "For the 3rd time I’m teaching 👩🏻‍🏫 my “Evidence & Controversy in Marine Science” MB5350 🦀🐡 class - it’s core (required) for our 🦭🦑 master of marine biology 🦈🪸  (MMB) students 🌊 at JCU. We have 110 students from 19+ countries & this is what they think is crucial today. Want to help? DM me! 🐠🪼",
+      "createdAt": "2025-02-01T00:10:51.062Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lh37yyzaik24",
+      "cid": "bafyreihpvhmfakd4b33tlu7ave4bpqy56diyh5okguiuehwdhkaimjkhsq",
+      "indexedAt": "2025-02-01T00:10:54.962Z",
+      "replyCount": 2,
+      "repostCount": 2,
+      "likeCount": 10,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-02-01-3lh37yyzaik24-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-02-01-3lh37yyzaik24-1-full.webp",
+            "alt": ""
+          },
+          {
+            "thumb": "/images/bluesky/2025-02-01-3lh37yyzaik24-2-thumb.webp",
+            "fullsize": "/images/bluesky/2025-02-01-3lh37yyzaik24-2-full.webp",
+            "alt": ""
+          }
+        ]
+      }
+    },
+    {
+      "text": "Some of my favourite scientist and topics!",
+      "createdAt": "2025-01-30T04:03:16.879Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lgwm2rtvpk2n",
+      "cid": "bafyreie33ub57dvvqcqhs4gjcswkvnqhlbiksxnh2rbpdskp237dduyrym",
+      "indexedAt": "2025-01-30T04:03:17.755Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 4,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      }
+    },
+    {
+      "text": "Superb post-doc opportunity 👇Read the thread and get your applications in!",
+      "createdAt": "2025-01-27T18:57:08.069Z",
+      "uri": "at://did:plc:wgptm3zs7qmk77a7secmppi7/app.bsky.feed.post/3lgqmme5op22u",
+      "cid": "bafyreibb32uloo4zzhtulzxzcfga2jsalhigobo6pqlvsyvpyt4rqw5cfm",
+      "indexedAt": "2025-01-27T18:57:08.552Z",
+      "replyCount": 0,
+      "repostCount": 5,
+      "likeCount": 11,
+      "isRepost": true,
+      "author": {
+        "handle": "nickajgraham.bsky.social",
+        "did": "did:plc:wgptm3zs7qmk77a7secmppi7"
+      }
+    },
+    {
+      "text": "Do you like sharks? 🦈 They can range in size from 🤏🏼 20cm to 📏20m & all kinds of shapes! Join us for Joel Gayford’s PhD confirmation seminar at JCU or DM for zoom link. “From ocean miniatures to ocean giants: the evolution of body size & body form in Chondrichthyes”\n\n#sharks #evolution #morphology",
+      "createdAt": "2025-01-29T08:23:23.894Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lguk4yfwwc2e",
+      "cid": "bafyreibx2iieqfllvxgpzcqkzg2zeo363pl55s5gpgge5denkbj6whxocy",
+      "indexedAt": "2025-01-29T08:23:27.554Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 3,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-01-29-3lguk4yfwwc2e-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-01-29-3lguk4yfwwc2e-1-full.webp",
+            "alt": ""
+          }
+        ]
+      }
+    },
+    {
+      "text": "How to change people's \nperspectives about climate? \n1) Bond over a shared value; \n2) Connect that value to climate impact; \n3) Inspire them to act together to protect what you value.",
+      "createdAt": "2025-01-28T16:15:36.249Z",
+      "uri": "at://did:plc:ncahbzowue66shpc2jeq4kbj/app.bsky.feed.post/3lgsu2grkq22h",
+      "cid": "bafyreiho3bmthalo4zgwnu4wjfjeyucs2co4tt5hanc3lewojruhxdqx2e",
+      "indexedAt": "2025-01-28T16:15:36.650Z",
+      "replyCount": 2,
+      "repostCount": 17,
+      "likeCount": 71,
+      "isRepost": true,
+      "author": {
+        "handle": "carlosariza.bsky.social",
+        "did": "did:plc:ncahbzowue66shpc2jeq4kbj"
+      }
+    },
+    {
+      "text": "I’m a scientist who studies how climate change impacts our lives and the places we love.\n\nMost of us are worried, but many feel stuck on what to do. If that's the way you feel, check out this list below!\n\nWe can’t fix it alone, but I know we can together. 💚",
+      "createdAt": "2025-01-09T16:37:22.265Z",
+      "uri": "at://did:plc:u3qtwr3xni67et44ip5vov2z/app.bsky.feed.post/3lfd4fujys22u",
+      "cid": "bafyreifchqobmxrmvy45sf4lvief62ohlwlowbdmlpkbwyj464jdik353i",
+      "indexedAt": "2025-01-09T16:37:23.946Z",
+      "replyCount": 150,
+      "repostCount": 987,
+      "likeCount": 2958,
+      "isRepost": true,
+      "author": {
+        "handle": "katharinehayhoe.com",
+        "did": "did:plc:u3qtwr3xni67et44ip5vov2z"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-01-09-3lfd4fujys22u-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-01-09-3lfd4fujys22u-1-full.webp",
+            "alt": "A list of the most effective ways an individual can catalyze change at the scale we need to effectively tackle climate change, based on social science."
+          }
+        ]
+      }
+    },
+    {
+      "text": "Researching climate change stress & adaptation in coral reef fishes & sharks. Passionate about #climateaction & advocating for equity, inclusion, & diversity in STEM. Committed to improving science communication & making science more accessible to all. #STEMdiversity #ScienceForAll #physioshark",
+      "createdAt": "2025-01-28T17:35:54.765Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lgsyk22zsv2j",
+      "cid": "bafyreiepnrlv2il7mo6sfoeev7tno27y4qwe4fu6s6wws4tmk3nagszujq",
+      "indexedAt": "2025-01-28T17:35:56.355Z",
+      "replyCount": 0,
+      "repostCount": 2,
+      "likeCount": 24,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "aspectRatio": {
+        "height": 2988,
+        "width": 5312
+      },
+      "embed": {
+        "video": {
+          "thumb": "/images/bluesky/2025-01-28-3lgsyk22zsv2j-video.jpg",
+          "uri": "https://video.bsky.app/watch/did%3Aplc%3Aftzmzxttvbmykiklfxig7squ/bafkreihfajkbfqzxwj5jngot6mh37s3xfvnzesovoyoxdrijhpxs32jbza/playlist.m3u8",
+          "title": "Blacktip reef shark in Mo’orea, French Polynesia - physioshark research program, ongoing since 2013."
+        }
+      }
+    },
+    {
+      "text": "PhD Students – Here are the top AI tools for researchers in 2025 www.linkedin.com/posts/dr-fah...",
+      "createdAt": "2025-01-27T19:35:04.148Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lgqoq6s57r2h",
+      "cid": "bafyreidlwi2afy55vzifx2ugdptnd33dx5qlxeqxbqcqcu42liqg5a2ocq",
+      "indexedAt": "2025-01-27T19:35:07.752Z",
+      "replyCount": 0,
+      "repostCount": 2,
+      "likeCount": 8,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.linkedin.com/posts/dr-faheem-ullah_research-tools-activity-7289243180212875264-8JG4?utm_source=share",
+          "title": "Faheem Ullah on LinkedIn: #research #tools | 51 comments",
+          "description": "PhD Students – Here are the top AI tools for researchers in 2025\n\nWant to learn how to use these AI tools?\n\nJoin Avi Staiman🎗️ in his AI tools… | 51 comments on LinkedIn",
+          "thumb": "/images/bluesky/2025-01-27-3lgqoq6s57r2h-external.webp"
+        }
+      },
+      "extractedUrl": "https://www.linkedin.com/posts/dr-faheem-ullah_research-tools-activity-7289243180212875264-8JG4?utm_source=share"
+    },
+    {
+      "text": "We have a starter pack for people studying predator-prey interactions, dynamics, consequences, ect. Please reply or DM if you want to be added. Also keep an eye out for the Gordon Research Conference on Predator-Prey interactions that will be held in early 2026 in Italy.\n\ngo.bsky.app/PACvzLU",
+      "createdAt": "2024-12-01T16:03:14.168Z",
+      "uri": "at://did:plc:o2i3lbua5anghdvwwd2eeqn4/app.bsky.feed.post/3lcaycwdkas2e",
+      "cid": "bafyreiagbldheux2kzgqalowp42rjtl6p7sryisggrcksgfsk474sn4d44",
+      "indexedAt": "2024-12-01T16:03:14.452Z",
+      "replyCount": 7,
+      "repostCount": 5,
+      "likeCount": 16,
+      "isRepost": true,
+      "author": {
+        "handle": "barneyluttbeg.bsky.social",
+        "did": "did:plc:o2i3lbua5anghdvwwd2eeqn4"
+      }
+    },
+    {
+      "text": "Ok, here’s my starter pack! go.bsky.app/4ASwaLv \nNon-exhaustive list!",
+      "createdAt": "2024-11-12T20:11:36.462Z",
+      "uri": "at://did:plc:nrk23x3bo3kief5ywy2cqfdi/app.bsky.feed.post/3larndkjbos2g",
+      "cid": "bafyreigim6c6jakgbcwng62xppvaq33jnwvctreffmoia4ox7cw4p6r3fu",
+      "indexedAt": "2024-11-12T20:11:37.309Z",
+      "replyCount": 48,
+      "repostCount": 92,
+      "likeCount": 308,
+      "isRepost": true,
+      "author": {
+        "handle": "euanritchie.bsky.social",
+        "did": "did:plc:nrk23x3bo3kief5ywy2cqfdi"
+      }
+    },
+    {
+      "text": "Roll up roll up!! Ahead of @ecolsocaus.bsky.social \n#ESAus2024, and at @euanritchie.bsky.social's excellent suggestion, I to have made a starter pack: \ngo.bsky.app/2A8GiTX\n\nPlease reply if you identify as a woman working in #ecology and #conservation in Australia/NZ so I can add you! 🌏🧪",
+      "createdAt": "2024-12-02T22:57:18.951Z",
+      "uri": "at://did:plc:utjcm2wzimeuotcg7iuflchp/app.bsky.feed.post/3lce7wbmwms2w",
+      "cid": "bafyreihumjs2juiwstznmutjle5m7cy6gu4rut4wehypvepbhm6eewmx5i",
+      "indexedAt": "2024-12-02T22:57:19.162Z",
+      "replyCount": 47,
+      "repostCount": 61,
+      "likeCount": 147,
+      "isRepost": true,
+      "author": {
+        "handle": "hollykirk.bsky.social",
+        "did": "did:plc:utjcm2wzimeuotcg7iuflchp"
+      }
+    },
+    {
+      "text": "Nearly complete fossil of nine-million-year-old Great White Shark ancestor found in Peru\n@cooperpalaeo.bsky.social #Peru\n#evolutionsoup #evolution #paleontology #fossils #sharks #science \n👇🏾👇🏻\nis.gd/h8CYzq",
+      "createdAt": "2025-01-22T13:41:37.579Z",
+      "uri": "at://did:plc:eciosm2dcy7vi4jrbuwpdnc3/app.bsky.feed.post/3lgdinldgvc2u",
+      "cid": "bafyreibcsriohnwgpdlgv7vcnpc4ns77mudb5oho4cougtypp5ookjqgjy",
+      "indexedAt": "2025-01-22T13:41:41.255Z",
+      "replyCount": 2,
+      "repostCount": 6,
+      "likeCount": 36,
+      "isRepost": true,
+      "author": {
+        "handle": "evolutionsoup.bsky.social",
+        "did": "did:plc:eciosm2dcy7vi4jrbuwpdnc3"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-01-22-3lgdinldgvc2u-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-01-22-3lgdinldgvc2u-1-full.webp",
+            "alt": "Nearly complete fossil of nine-million-year-old Great White Shark ancestor found in Peru\n"
+          }
+        ]
+      },
+      "extractedUrl": "https://is.gd/h8CYzq"
+    },
+    {
+      "text": "Hit the target: A new experimental method to select bioindicators of #microplastic ingestion by marine fish www.sciencedirect.com/science/arti...",
+      "createdAt": "2025-01-27T03:18:33.930Z",
+      "uri": "at://did:plc:sf5yptrhmyx6dvle6ss52hn5/app.bsky.feed.post/3lgoy62slck2p",
+      "cid": "bafyreifjwcxhopvg46pi6623bu5ujffjo3jwxbrz5dxqbbpf7s4dvoqsmi",
+      "indexedAt": "2025-01-27T03:18:36.055Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 6,
+      "isRepost": true,
+      "author": {
+        "handle": "tonyrwalker1.bsky.social",
+        "did": "did:plc:sf5yptrhmyx6dvle6ss52hn5"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.sciencedirect.com/science/article/abs/pii/S0013935125001914",
+          "title": "Hit the target: A new experimental method to select bioindicators of microplastic ingestion by marine fish",
+          "description": "Implementing biomonitoring programs for assessing the impact of microplastic ingestion on marine organisms is a priority to verify the effectiveness o…",
+          "thumb": "/images/bluesky/2025-01-27-3lgoy62slck2p-external.webp"
+        }
+      },
+      "extractedUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0013935125001914"
+    },
+    {
+      "text": "As the angry orange’s presidency accelerates the unraveling of climate progress – Bloomberg Philanthropies is stepping in to urgently fund the fight to protect our planet’s future.\n\nwww.reuters.com/sustainabili...\n\n#climatecrisis\n#UNFCCC\n#climateactionnow",
+      "createdAt": "2025-01-27T17:01:55.631Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lgqg6dwuw22v",
+      "cid": "bafyreiao5oqjag7joqdejjkxemcjd2sy5ka2axdqsnttv6balkueknywpa",
+      "indexedAt": "2025-01-27T17:01:59.664Z",
+      "replyCount": 0,
+      "repostCount": 5,
+      "likeCount": 13,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.reuters.com/sustainability/bloomberg-philanthropy-cover-us-climate-dues-after-paris-withdrawal-2025-01-23/",
+          "title": "Bloomberg philanthropy to cover U.S. climate dues after Paris withdrawal",
+          "description": "Former New York Mayor Michael Bloomberg's philanthropy and other U.S. funders said on Thursday they will cover U.S. financial obligations to the UN climate framework after President Donald Trump called for the U.S. to withdraw - for a second time - from the Paris climate agreement.",
+          "thumb": "/images/bluesky/2025-01-27-3lgqg6dwuw22v-external.webp"
+        }
+      },
+      "extractedUrl": "https://www.reuters.com/sustainability/bloomberg-philanthropy-cover-us-climate-dues-after-paris-withdrawal-2025-01-23/"
+    },
+    {
+      "text": "\n#Nanoplastic exposure inhibits growth, photosynthetic pigment synthesis and oxidative enzymes in microalgae: a new threat to primary producers in aquatic environment\n\nwww.sciencedirect.com/science/arti...",
+      "createdAt": "2025-01-24T11:37:07.570Z",
+      "uri": "at://did:plc:sf5yptrhmyx6dvle6ss52hn5/app.bsky.feed.post/3lgicmsc6ek2w",
+      "cid": "bafyreiadifiqviekhaftgbmcr2ejvqhvnykdz2io6o7zc7jxyfh4z54f6a",
+      "indexedAt": "2025-01-24T11:37:10.049Z",
+      "replyCount": 0,
+      "repostCount": 4,
+      "likeCount": 11,
+      "isRepost": true,
+      "author": {
+        "handle": "tonyrwalker1.bsky.social",
+        "did": "did:plc:sf5yptrhmyx6dvle6ss52hn5"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.sciencedirect.com/science/article/pii/S2772416625000257",
+          "title": "Nanoplastic exposure inhibits growth, photosynthetic pigment synthesis and oxidative enzymes in microalgae: a new threat to primary producers in aquatic environment",
+          "description": "The acute toxicity of graded concentrations of polysterene nanoplastic (PS NPs) spheres (Size 0.1 µm) was evaluated to ascertain the effects of NPs on…",
+          "thumb": "/images/bluesky/2025-01-24-3lgicmsc6ek2w-external.webp"
+        }
+      },
+      "extractedUrl": "https://www.sciencedirect.com/science/article/pii/S2772416625000257"
+    },
+    {
+      "text": "Human pollution & climate change are sapping coastal waters of oxygen & now Liam Tigert, Peter Hubbard & @cosimaporteus.bsky.social show that fish struggle to smell some food odours when O2 levels are low, although the sense recovers when O2 returns to normal\n\njournals.biologists.com/jeb/article/...",
+      "createdAt": "2025-01-14T16:47:57.653Z",
+      "uri": "at://did:plc:k45xahtmq3qsgaqpkcxfwohy/app.bsky.feed.post/3lfppdfs4y22s",
+      "cid": "bafyreidd4rgigfo4uhdqw7u2q4bwhaglrhpqdgyjmotwkcxefxesvb547q",
+      "indexedAt": "2025-01-14T16:47:59.563Z",
+      "replyCount": 1,
+      "repostCount": 5,
+      "likeCount": 20,
+      "isRepost": true,
+      "author": {
+        "handle": "jexpbiol.bsky.social",
+        "did": "did:plc:k45xahtmq3qsgaqpkcxfwohy"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-01-14-3lfppdfs4y22s-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-01-14-3lfppdfs4y22s-1-full.webp",
+            "alt": "Sparus aurata (gilt-head seabream), with a European sea bass (Dicentrarchus labrax) in the background, in the Maremagnum Room of the Aquarium Finisterrae (A Coruña, Galicia, Spain). Photo credit: Fernando Losada Rodríguez, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/, via Wikimedia Commons."
+          }
+        ]
+      },
+      "extractedUrl": "https://journals.biologists.com/jeb/article/228/1/jeb249912/364958"
+    },
+    {
+      "text": "Some desert bees have ways to keep themselves cool even in the scorching sun. Recently, Johnson & co showed that as the world gets warmer, even their ways of cooling off won’t be enough for these bees to beat the heat, even if they stay in the shade\n\njournals.biologists.com/jeb/article/...",
+      "createdAt": "2025-01-13T09:49:16.413Z",
+      "uri": "at://did:plc:k45xahtmq3qsgaqpkcxfwohy/app.bsky.feed.post/3lfmhhstx2s2d",
+      "cid": "bafyreickicpzdyhuyyhcf6cgc2dqqp5uuiefbe7lcrlldxfs3z4b2bawxy",
+      "indexedAt": "2025-01-13T09:49:20.253Z",
+      "replyCount": 0,
+      "repostCount": 7,
+      "likeCount": 14,
+      "isRepost": true,
+      "author": {
+        "handle": "jexpbiol.bsky.social",
+        "did": "did:plc:k45xahtmq3qsgaqpkcxfwohy"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-01-13-3lfmhhstx2s2d-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-01-13-3lfmhhstx2s2d-1-full.webp",
+            "alt": "A large morph male Centris pallida (top) flies away with a female (bottom). Photo credit: Bruce Taubert."
+          }
+        ]
+      },
+      "extractedUrl": "https://journals.biologists.com/jeb/article/228/1/jeb250064/364934/"
+    },
+    {
+      "text": "Find out more about JEB's new article type, Theory & Modelling, allowing scientists to publish research leveraging modelling and theory to address new biological questions, in Sheila Patek, Monica Daley, Matt McHenry & Sanjay Sane's Editorial\n\njournals.biologists.com/jeb/article/...",
+      "createdAt": "2025-01-02T13:47:26.466Z",
+      "uri": "at://did:plc:k45xahtmq3qsgaqpkcxfwohy/app.bsky.feed.post/3ler7nkthxs26",
+      "cid": "bafyreigce2q3x2hiw3mkodqana7jgpnwggtuujoxy3k4mhvzr5eaefm5be",
+      "indexedAt": "2025-01-02T13:47:29.452Z",
+      "replyCount": 0,
+      "repostCount": 18,
+      "likeCount": 28,
+      "isRepost": true,
+      "author": {
+        "handle": "jexpbiol.bsky.social",
+        "did": "did:plc:k45xahtmq3qsgaqpkcxfwohy"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "/images/bluesky/2025-01-02-3ler7nkthxs26-1-thumb.webp",
+            "fullsize": "/images/bluesky/2025-01-02-3ler7nkthxs26-1-full.webp",
+            "alt": "Screen shot of the top of the first page of the Journal of Experimental Biology Editorial, JEB launches a new article type for theory and modelling studies, written by S. N. Patek, Monica A. Daley, Matthew McHenry and Sanjay Sane. The first sentence of the Editorial reads: JEB recently launched a new article type called Theory & Modelling."
+          }
+        ]
+      },
+      "extractedUrl": "https://journals.biologists.com/jeb/article/227/24/jeb249988/363431"
+    },
+    {
+      "text": "I’m shifting over from Twitter/X, as the platform is so far from my values now. I did love my #science #fish #shark #conservation #marinebiology #scicomm #STEM conversations though and hope to continue them here!",
+      "createdAt": "2024-11-18T15:12:04.696Z",
+      "uri": "at://did:plc:ftzmzxttvbmykiklfxig7squ/app.bsky.feed.post/3lba7fi2xy22w",
+      "cid": "bafyreibqa3zocf7wkyujilf6xvvsbewjt2ajq2vczki2snmvhiqkq4yhdi",
+      "indexedAt": "2024-11-18T15:12:08.053Z",
+      "replyCount": 2,
+      "repostCount": 1,
+      "likeCount": 12,
+      "isRepost": false,
+      "author": {
+        "handle": "physiologyfish.bsky.social",
+        "did": "did:plc:ftzmzxttvbmykiklfxig7squ"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://media.tenor.com/T1KA3BiVvfsAAAAC/shark-tale-don-lino.gif?hh=263&ww=498",
+          "title": "a shark from the movie monsters inc says let 's yeah let 's talk over here .",
+          "description": "ALT: a shark from the movie monsters inc says let 's yeah let 's talk over here .",
+          "thumb": "/images/bluesky/2024-11-18-3lba7fi2xy22w-external.webp"
+        }
+      },
+      "extractedUrl": "https://media.tenor.com/T1KA3BiVvfsAAAAC/shark-tale-don-lino.gif?hh=263&ww=498"
+    }
+  ]
+}
