@@ -16,9 +16,10 @@ const securityHeaders = [
             "default-src 'self'",
             "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://va.vercel-scripts.com",
             "style-src 'self' 'unsafe-inline'",
-            "img-src 'self' data: blob: https://rummerlab.com https://physiology.org https://*.cdninstagram.com https://*.bsky.app https://*.microlink.io https://*.youtube.com https://i.ytimg.com https://www.google-analytics.com",
-            "font-src 'self'",
-            "connect-src 'self' https://rummerlab.com https://www.google-analytics.com https://*.google-analytics.com https://vitals.vercel-insights.com https://va.vercel-scripts.com",
+            "img-src 'self' data: blob: https://rummerlab.com https://physiology.org https://*.cdninstagram.com https://*.bsky.app https://*.microlink.io https://*.youtube.com https://i.ytimg.com https://www.google-analytics.com https://maps.wanderstories.space https://tiles.basemaps.cartocdn.com https://*.basemaps.cartocdn.com",
+            "font-src 'self' data: https://tiles.basemaps.cartocdn.com https://*.basemaps.cartocdn.com",
+            "connect-src 'self' https://rummerlab.com https://www.google-analytics.com https://*.google-analytics.com https://vitals.vercel-insights.com https://va.vercel-scripts.com https://maps.wanderstories.space https://tiles.basemaps.cartocdn.com https://*.basemaps.cartocdn.com",
+            "worker-src 'self' blob:",
             "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com",
             "frame-ancestors 'none'",
             "object-src 'none'",
@@ -109,7 +110,7 @@ const nextConfig = {
         },
         {
             source: '/collaborators.html',
-            destination: 'https://rummerlab.com/collaborators',
+            destination: '/collaborators',
             permanent: true,
         },
         {

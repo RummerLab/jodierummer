@@ -10,7 +10,7 @@ Stack: Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, Radix UI. 
 
 ## Project overview
 
-Personal site for Professor Jodie Rummer at James Cook University: about/CV, research, publications, media, women in science, and team.
+Personal site for Professor Jodie Rummer at James Cook University: about/CV, research, publications, collaborators, media, women in science, and team.
 
 Sister sites: [rummerlab.com](https://rummerlab.com), [physioshark.org](https://physioshark.org). Spell **RummerLab** with no space.
 
@@ -44,6 +44,7 @@ If you suspect a security issue, run `snyk test`.
 - Style with Tailwind. UI must work in light and dark modes, and on desktop, tablet, and mobile.
 - Use Radix primitives already in the project for accessible interactive UI.
 - Team data, publications, and `/media` coverage come from RummerLab APIs (`https://rummerlab.com/api/scholar/ynWS968AAAAJ/team`, `https://rummerlab.com/api/papers`, `https://rummerlab.com/api/papers/featured`, `https://rummerlab.com/api/scholar/ynWS968AAAAJ/publications`, and `https://rummerlab.com/api/media?site=jodierummer`). Do not hardcode featured publications or recent media cards, and do not copy PDFs into this repo. Keep TEDx / SciComm sections local.
+- Collaborator map points live in `data/collaborator-locations.ts` and the named directory in `data/collaborators.json`. `/collaborators` uses a MapLibre globe (`maplibre-gl`). MapLibre GL JS v6 needs worker assets under `public/maplibre/` — `predev` / `prebuild` run `scripts/copy-maplibre-worker.mjs`. RummerLab has no public locations API; keep this curated list aligned with Scholar coauthors, JCU Research Online, and RummerLab's catalogue.
 - Bluesky history lives in this repo (`data/bluesky-posts.json` plus images under `public/images/bluesky/`). `pnpm run download-bluesky` (also `prebuild`) refreshes the cache from the public Bluesky API. The homepage feed merges that cache with a live fetch so posts still render if the API is down. Do not move this archive to RummerLab unless another site needs it.
 - Video JSON-LD `uploadDate` values must be ISO 8601 datetimes with a time zone (`toSchemaDateTime` in `lib/schema-datetime.ts`). Date-only values fail Google Search Console.
 - Use `git mv` when moving files.
