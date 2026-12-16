@@ -14,7 +14,8 @@ const navigation = {
                 { name: 'Ecological & Conservation Physiology', href: '/research#eco-physiology' },
                 { name: 'Climate Change Adaptation', href: '/research#climate-adaptation' },
                 { name: 'Shark & Ray Research', href: '/research#shark-research' },
-                { name: 'Major Grants', href: '/research#grants' }
+                { name: 'Major Grants', href: '/research#grants' },
+                { name: 'Team', href: '/team' }
             ]
         },
         { name: 'Publications', href: '/publications' },

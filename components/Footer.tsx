@@ -60,6 +60,7 @@ const footerLinks = [
   { name: 'Research', href: '/research' },
   { name: 'Publications', href: '/publications' },
   { name: 'Collaborators', href: '/collaborators' },
+  { name: 'Team', href: '/team' },
   { name: 'Women in Science', href: '/women-in-science' },
   { name: 'Media', href: '/media' },
   { name: 'Contact', href: '/contact' },

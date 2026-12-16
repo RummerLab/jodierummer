@@ -19,6 +19,12 @@ const researchLinks = [
     isExternal: false,
   },
   {
+    title: 'Team',
+    href: '/team',
+    description: 'Meet the researchers, students, and alumni working with Dr. Jodie Rummer.',
+    isExternal: false,
+  },
+  {
     title: 'RummerLab',
     href: 'https://rummerlab.com',
     description: 'Visit the RummerLab website for detailed research information.',
